@@ -1,0 +1,62 @@
+{
+  "step": 1050,
+  "criterion": 0.0625,
+  "validation": {
+    "color": {
+      "correct": 298,
+      "total": 622,
+      "accuracy": 0.4790996784565916
+    },
+    "entity": {
+      "correct": 103,
+      "total": 274,
+      "accuracy": 0.3759124087591241
+    },
+    "binding_roles": {
+      "correct": 61,
+      "total": 274,
+      "accuracy": 0.22262773722627738
+    },
+    "binding_strict": {
+      "correct": 8,
+      "total": 128,
+      "accuracy": 0.0625
+    },
+    "entity_correct_structure_wrong": 18,
+    "complex": {
+      "correct": 0,
+      "total": 9,
+      "accuracy": 0.0
+    },
+    "link": {
+      "correct": 3,
+      "total": 9,
+      "accuracy": 0.3333333333333333
+    },
+    "held_combination": {
+      "correct": 0,
+      "total": 0,
+      "accuracy": null
+    },
+    "same_class": {
+      "correct": 4,
+      "total": 50,
+      "accuracy": 0.08
+    },
+    "action": {
+      "correct": 4,
+      "total": 50,
+      "accuracy": 0.08
+    },
+    "spatial": {
+      "correct": 4,
+      "total": 78,
+      "accuracy": 0.05128205128205128
+    },
+    "role_swap": {
+      "correct": 76,
+      "total": 118,
+      "accuracy": 0.6440677966101694
+    }
+  }
+}
