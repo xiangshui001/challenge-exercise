@@ -1,0 +1,4 @@
+target,unshuffled,mean,lo,hi,mean_reallocated
+residual,122,121.9373,120.0,123.0,40.105
+continue_cov,118,118.631,116.0,121.0,99.84
+continue_gain,121,120.547,118.0,123.0,63.905

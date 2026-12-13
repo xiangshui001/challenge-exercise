@@ -1,0 +1,5 @@
+split,n,images,multi_name,local_conflict_possible,local_non_solution,both_sides_distractors,two_ambiguous_one_joint,genuinely_filtered_by_both,multiple_gold_middle,neither_forced
+train,647,208,83,31,28,6,6,0,4,83
+val,66,23,12,1,1,0,0,0,0,4
+test,99,99,15,6,5,0,0,0,1,5
+test_held,56,56,9,4,3,0,0,0,1,1

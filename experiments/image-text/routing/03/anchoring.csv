@@ -1,0 +1,6 @@
+B_weight,R_diff_from_B,R_new_right_vs_B,R_new_wrong_vs_B,R,SO,SR,OR,SOR,reachable_any,newly_reachable,lost,pre_S,active_S,active_S_fix,active_S_harm,active_S_changed,pre_O,active_O,active_O_fix,active_O_harm,active_O_changed,pre_R,active_R,active_R_fix,active_R_harm,active_R_changed,absent_READ_cases,restored_some_route,restored_SR,restored_OR,restored_active_S,restored_active_O,restored_active_R
+1.0,0,0,0,88,104,90,91,103,109,0,0,102,103,0,0,0,105,105,0,0,0,89,92,0,0,0,22,0,0,0,0,0,0
+0.75,0,0,0,88,104,92,94,108,111,2,0,103,104,1,0,1,105,105,0,0,0,94,97,5,0,14,22,2,1,1,1,0,2
+0.5,8,3,1,90,104,93,101,110,116,7,0,101,104,1,0,1,107,107,2,0,2,100,103,12,1,31,22,4,3,3,1,0,4
+0.25,121,23,14,97,104,100,102,113,131,22,0,99,104,3,2,11,104,103,5,7,19,100,103,22,11,104,22,18,16,14,3,4,13
+0.0,150,27,21,94,104,97,102,112,136,28,1,98,101,4,6,22,104,106,8,7,24,100,105,30,17,134,22,22,20,19,3,7,19

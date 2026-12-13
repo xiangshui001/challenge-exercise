@@ -1,0 +1,16 @@
+source,rule,reopen,correct,fix,harm,changed,net,random_mean,random_lo,random_hi
+base,never,0,100,0,0,0,0,,,
+base,suspect,232,109,15,6,78,9,,,
+base,low_gap,232,111,15,4,77,11,,,
+base,always,320,110,18,8,92,10,,,
+base,random,232,,,,,,107.2502,103.0,112.0
+shared,never,0,100,0,0,0,0,,,
+shared,suspect,232,120,23,3,86,20,,,
+shared,low_gap,232,119,23,4,89,19,,,
+shared,always,320,122,28,6,101,22,,,
+shared,random,232,,,,,,115.9608,111.0,121.0
+relation,never,0,100,0,0,0,0,,,
+relation,suspect,232,116,22,6,88,16,,,
+relation,low_gap,232,117,23,6,91,17,,,
+relation,always,320,120,28,8,103,20,,,
+relation,random,232,,,,,,114.5298,109.0,120.0

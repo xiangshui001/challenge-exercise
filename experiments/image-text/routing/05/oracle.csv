@@ -1,0 +1,9 @@
+split,group,n,correct_before,correct_after,class_first,class_color_first,role_first,class_all,class_color_all,role_all,pair_oracle,reachable_checked_only,need_one,need_many
+test,all,320,98,100,113,113,115,114,114,115,115,142,133,72
+test,both_wrong,205,0,0,0,0,0,0,0,0,0,30,133,72
+test,agree,170,67,67,67,67,67,67,67,67,67,67,63,40
+test,disagree,150,31,33,46,46,48,47,47,48,48,75,70,32
+chain,all,99,21,19,26,26,26,26,26,26,26,30,29,44
+chain,both_wrong,73,0,0,0,0,0,0,0,0,0,6,29,44
+chain,agree,42,7,7,7,7,7,7,7,7,7,7,11,24
+chain,disagree,57,14,12,19,19,19,19,19,19,19,23,18,20

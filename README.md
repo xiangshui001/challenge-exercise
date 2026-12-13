@@ -1,5 +1,9 @@
 # challenge-exercise
 
+**[图文实验完整索引](experiments/image-text/)** · [17 页课堂讲稿](experiments/image-text/talk/) · [离线复核](experiments/image-text/check.py)
+
+归档按实验五、结构绑定、GPU 诊断、十轮专家路由和 SceneProp 案例组织，保留失败对照、数据范围与复核条件。下文保留早期 M0 阶段的计划和记录。
+
 ## 当前主线：M0｜先验证视觉语言模型的语义关系问题是否成立
 
 **研究问题**：模型是否会系统性混淆“同义改写、方向性蕴含、冲突、视觉证据不足和义项歧义”？辞书中的义项与有类型的关系能否提供超过普通释义文本的独立帮助？

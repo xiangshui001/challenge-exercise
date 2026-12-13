@@ -1,0 +1,13 @@
+model,axis,group,n,positive,raw,adjusted,accuracy_before,accuracy_after
+BIND,LR,armchair,31,31,4,15,35,46
+BIND,LR,chair,45,42,3,17,46,60
+BIND,LR,table,27,26,0,17,27,44
+BIND,OU,armchair,31,18,0,10,31,38
+BIND,OU,chair,45,23,0,6,45,46
+BIND,OU,table,27,16,0,9,27,32
+READ,LR,armchair,31,30,5,9,36,40
+READ,LR,chair,45,38,0,9,45,52
+READ,LR,table,27,25,0,11,27,38
+READ,OU,armchair,31,20,0,6,31,35
+READ,OU,chair,45,21,4,8,45,42
+READ,OU,table,27,16,0,4,27,25

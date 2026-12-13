@@ -1,0 +1,13 @@
+first,subset,n,BB,BR,RB,RR,plan,same,lock,late,evidence,feedback,flip
+S,all,320,116,123,123,125,122,123,114,125,124,124,131
+S,source_disagrees,150,41,48,46,51,48,49,40,49,49,50,55
+S,only_mixed,0,0,0,0,0,0,0,0,0,0,0,0
+S,can_recover_second,8,5,6,6,3,0,0,2,4,3,4,7
+S,changed_second,58,27,28,30,29,27,26,27,29,29,29,29
+S,evidence_and_feedback_differ,37,12,13,14,12,13,13,13,14,13,13,13
+O,all,320,116,123,123,125,122,123,129,125,123,124,116
+O,source_disagrees,150,41,48,46,51,48,49,54,49,49,49,41
+O,only_mixed,0,0,0,0,0,0,0,0,0,0,0,0
+O,can_recover_second,17,6,4,10,11,0,5,10,2,1,3,6
+O,changed_second,58,22,20,20,19,19,20,20,19,19,21,20
+O,evidence_and_feedback_differ,42,17,15,15,13,13,14,14,14,14,15,15

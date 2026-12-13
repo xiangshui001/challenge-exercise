@@ -1,0 +1,272 @@
+{
+  "B0.t2i": {
+    "group_by": "image_id",
+    "fixed_gallery": true,
+    "paired": false,
+    "groups": 1000,
+    "repeats": 2000,
+    "seed": 2026,
+    "metrics": {
+      "hit_recall_at_1": {
+        "estimate": 0.6236,
+        "low": 0.6026,
+        "high": 0.64421
+      },
+      "hit_recall_at_5": {
+        "estimate": 0.8568,
+        "low": 0.8426,
+        "high": 0.8704
+      },
+      "hit_recall_at_10": {
+        "estimate": 0.9204,
+        "low": 0.909995,
+        "high": 0.9308
+      },
+      "hit_recall_at_20": {
+        "estimate": 0.9556,
+        "low": 0.9478,
+        "high": 0.9628
+      },
+      "hit_recall_at_50": {
+        "estimate": 0.9844,
+        "low": 0.98,
+        "high": 0.9882
+      },
+      "ndcg_at_10": {
+        "estimate": 0.771343854068346,
+        "low": 0.7564565432673851,
+        "high": 0.785366027970943
+      },
+      "set_recall_at_10": {
+        "estimate": 0.9204,
+        "low": 0.909995,
+        "high": 0.9308
+      }
+    }
+  },
+  "B1.t2i": {
+    "group_by": "image_id",
+    "fixed_gallery": true,
+    "paired": false,
+    "groups": 1000,
+    "repeats": 2000,
+    "seed": 2026,
+    "metrics": {
+      "hit_recall_at_1": {
+        "estimate": 0.834,
+        "low": 0.8198,
+        "high": 0.8472
+      },
+      "hit_recall_at_5": {
+        "estimate": 0.9632,
+        "low": 0.9566,
+        "high": 0.9696
+      },
+      "hit_recall_at_10": {
+        "estimate": 0.982,
+        "low": 0.978,
+        "high": 0.986
+      },
+      "hit_recall_at_20": {
+        "estimate": 0.9918,
+        "low": 0.989,
+        "high": 0.9944
+      },
+      "hit_recall_at_50": {
+        "estimate": 0.9974,
+        "low": 0.9958,
+        "high": 0.9988
+      },
+      "ndcg_at_10": {
+        "estimate": 0.9139946352421193,
+        "low": 0.9062634681303291,
+        "high": 0.921606381017996
+      },
+      "set_recall_at_10": {
+        "estimate": 0.982,
+        "low": 0.978,
+        "high": 0.986
+      }
+    }
+  },
+  "F1.t2i": {
+    "group_by": "image_id",
+    "fixed_gallery": true,
+    "paired": false,
+    "groups": 1000,
+    "repeats": 2000,
+    "seed": 2026,
+    "metrics": {
+      "hit_recall_at_1": {
+        "estimate": 0.8082,
+        "low": 0.7924,
+        "high": 0.8234
+      },
+      "hit_recall_at_5": {
+        "estimate": 0.9592,
+        "low": 0.9516,
+        "high": 0.966
+      },
+      "hit_recall_at_10": {
+        "estimate": 0.9796,
+        "low": 0.975,
+        "high": 0.984
+      },
+      "hit_recall_at_20": {
+        "estimate": 0.9916,
+        "low": 0.989,
+        "high": 0.9942
+      },
+      "hit_recall_at_50": {
+        "estimate": 0.9982,
+        "low": 0.997,
+        "high": 0.9992
+      },
+      "ndcg_at_10": {
+        "estimate": 0.8988074577615247,
+        "low": 0.8892133326666365,
+        "high": 0.9077296556600564
+      },
+      "set_recall_at_10": {
+        "estimate": 0.9796,
+        "low": 0.975,
+        "high": 0.984
+      }
+    }
+  },
+  "B0.i2t": {
+    "group_by": "image_id",
+    "fixed_gallery": true,
+    "paired": false,
+    "groups": 1000,
+    "repeats": 2000,
+    "seed": 2026,
+    "metrics": {
+      "hit_recall_at_1": {
+        "estimate": 0.821,
+        "low": 0.797,
+        "high": 0.844
+      },
+      "hit_recall_at_5": {
+        "estimate": 0.968,
+        "low": 0.957,
+        "high": 0.978
+      },
+      "hit_recall_at_10": {
+        "estimate": 0.988,
+        "low": 0.981,
+        "high": 0.994
+      },
+      "hit_recall_at_20": {
+        "estimate": 0.994,
+        "low": 0.989,
+        "high": 0.998
+      },
+      "hit_recall_at_50": {
+        "estimate": 0.999,
+        "low": 0.997,
+        "high": 1.0
+      },
+      "ndcg_at_10": {
+        "estimate": 0.7388839980939742,
+        "low": 0.7233942192571725,
+        "high": 0.7538608121671106
+      },
+      "set_recall_at_10": {
+        "estimate": 0.7497999999999999,
+        "low": 0.7339999999999989,
+        "high": 0.7644049999999997
+      }
+    }
+  },
+  "B1.i2t": {
+    "group_by": "image_id",
+    "fixed_gallery": true,
+    "paired": false,
+    "groups": 1000,
+    "repeats": 2000,
+    "seed": 2026,
+    "metrics": {
+      "hit_recall_at_1": {
+        "estimate": 0.939,
+        "low": 0.924,
+        "high": 0.953
+      },
+      "hit_recall_at_5": {
+        "estimate": 0.999,
+        "low": 0.997,
+        "high": 1.0
+      },
+      "hit_recall_at_10": {
+        "estimate": 0.999,
+        "low": 0.997,
+        "high": 1.0
+      },
+      "hit_recall_at_20": {
+        "estimate": 1.0,
+        "low": 1.0,
+        "high": 1.0
+      },
+      "hit_recall_at_50": {
+        "estimate": 1.0,
+        "low": 1.0,
+        "high": 1.0
+      },
+      "ndcg_at_10": {
+        "estimate": 0.8926262280716646,
+        "low": 0.8826945553720904,
+        "high": 0.9016294315957372
+      },
+      "set_recall_at_10": {
+        "estimate": 0.906,
+        "low": 0.8961999999999972,
+        "high": 0.9153999999999962
+      }
+    }
+  },
+  "F1.i2t": {
+    "group_by": "image_id",
+    "fixed_gallery": true,
+    "paired": false,
+    "groups": 1000,
+    "repeats": 2000,
+    "seed": 2026,
+    "metrics": {
+      "hit_recall_at_1": {
+        "estimate": 0.936,
+        "low": 0.919,
+        "high": 0.951
+      },
+      "hit_recall_at_5": {
+        "estimate": 0.996,
+        "low": 0.992,
+        "high": 0.999
+      },
+      "hit_recall_at_10": {
+        "estimate": 1.0,
+        "low": 1.0,
+        "high": 1.0
+      },
+      "hit_recall_at_20": {
+        "estimate": 1.0,
+        "low": 1.0,
+        "high": 1.0
+      },
+      "hit_recall_at_50": {
+        "estimate": 1.0,
+        "low": 1.0,
+        "high": 1.0
+      },
+      "ndcg_at_10": {
+        "estimate": 0.890305301216344,
+        "low": 0.8803696880614266,
+        "high": 0.899623616574888
+      },
+      "set_recall_at_10": {
+        "estimate": 0.9034000000000001,
+        "low": 0.8935999999999964,
+        "high": 0.9125999999999967
+      }
+    }
+  }
+}

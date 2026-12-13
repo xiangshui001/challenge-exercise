@@ -1,0 +1,13 @@
+model,axis,reference_draw,n,actual_both,expected_both,actual_photos,expected_photos
+BIND,LR,different_subject,103,49,9.523226557949913,150,112.05490972626674
+BIND,LR,different_subject_same_furniture,103,49,14.232051282051282,150,116.78449883449883
+BIND,LR,same_subject_different_furniture,78,40,6.0,116,83.5
+BIND,OU,different_subject,103,25,3.954647641234712,116,104.25376237623763
+BIND,OU,different_subject_same_furniture,103,25,3.8762237762237763,116,104.42435897435897
+BIND,OU,same_subject_different_furniture,78,20,5.5,91,78.5
+READ,LR,different_subject,103,29,7.073630363036304,130,109.45688604154533
+READ,LR,different_subject_same_furniture,103,29,13.451398601398601,130,115.59475524475525
+READ,LR,same_subject_different_furniture,78,24,7.5,100,85.0
+READ,OU,different_subject,103,18,3.338798291593865,102,102.91765094156474
+READ,OU,different_subject_same_furniture,103,18,5.646037296037296,102,103.50897435897437
+READ,OU,same_subject_different_furniture,78,12,0.0,75,78.0

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图文 Thinking 架构对照｜对象、证据与专家</title>
+<style>
+:root{--ink:#142e38;--dim:#45616c;--a:#056858;--soft:#e2f3eb;--border:#d4e1df;--sand:#fff1dc;--rust:#8b421a}
+*{box-sizing:border-box}
+body{background:#f4f7f6;color:var(--ink);margin:0;font:16px/1.75 'Noto Sans CJK SC','PingFang SC','Microsoft Yahei',sans-serif}
+main{margin:auto;max-width:1100px;padding:0 30px 56px}
+header{padding:40px 0 18px}
+a{color:#005d63;text-underline-offset:.21em;overflow-wrap:anywhere}
+a:hover{color:#893517}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.4;letter-spacing:-.02em}
+h1{font-size:clamp(28px,4vw,43px);margin:8px 0 12px}
+h2{font-size:24px;margin:8px 0 12px}
+h3{font-size:19px;margin-bottom:5px}
+.tiny{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.09em;color:var(--a)}
+header p{max-width:850px;font-size:17px;color:var(--dim)}
+.hero,.note,details{border:1px solid var(--border);border-radius:15px;background:white}
+.hero{padding:24px 28px;margin:9px 0 28px}
+.hero h2{margin:0 0 17px}
+small,.muted{font-size:14px;line-height:1.75;color:var(--dim)}
+.model{display:grid;grid-template-columns:135px 1fr;align-items:center;gap:18px;margin:0 0 8px}
+.model strong{font-size:15px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:23px;padding:0;margin:0;list-style:none}
+.flow li{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;background:#ecf1f4;color:#264956;font-size:14px;line-height:1.5;border-radius:7px;min-height:52px;padding:8px 10px;font-weight:550}
+.flow li + li:before{content:'→';position:absolute;left:-22px;width:21px;color:#568080;font-size:17px;top:calc(50% - 13px)}
+.flow li:nth-child(3),.model:nth-of-type(2) li:nth-child(2){background:var(--soft);color:#075849}
+.gold li:nth-child(3){background:var(--sand);color:var(--rust)}
+.hero .muted{padding-top:9px}
+.control{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:13px 0}
+button{font:inherit;font-size:14px;cursor:pointer;border-radius:30px;border:1px solid #b7cfc9;background:#fff;color:var(--ink);padding:6px 15px}
+button[aria-pressed=true]{background:#095e54;color:white;border-color:#095e54}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #df9732;outline-offset:3px}
+#toggle{margin-left:auto;border:0;background:transparent;color:var(--a)}
+details{margin:10px 0;overflow:clip}
+summary{cursor:pointer;padding:18px 22px;display:grid;grid-template-columns:36px 1fr auto 18px;gap:9px;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'＋';font-size:18px;color:var(--a)}
+details[open] summary:after{content:'−'}
+summary:focus-visible{outline-offset:-4px}
+summary span{min-width:0;overflow-wrap:anywhere}summary b{display:block;font-size:18px;line-height:1.45}
+summary span:last-of-type{color:var(--dim);font-size:13px;text-align:right}
+summary em{font:600 14px ui-monospace,monospace;color:var(--a)}
+summary:hover{background:#f8fbfa}
+.body{padding:0 24px 22px}
+.body p{margin-top:12px;font-size:15px}
+.body p b{color:var(--a);font-size:14px;margin-right:13px}
+.body .limit{background:#faf5ec;padding:10px 14px;border-radius:6px}
+.body .limit b{color:var(--rust)}
+.links{font-size:14px;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+.links a:after{content:' ↗'}
+.note{padding:24px 28px;margin-top:28px}
+.note p{margin:10px 0}
+.eq{font:500 16px/1.65 'Georgia','Noto Sans CJK SC',serif;background:#edf6f2;color:#094d40;padding:14px 18px;border-radius:8px;overflow-wrap:anywhere}
+.test{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0 8px}
+.test>div{background:#f1f5f6;padding:16px;border-radius:10px;font-size:15px}
+.test h3{font-size:16px}
+footer{color:var(--dim);margin:20px 0 5px;font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:750px){main{padding:0 15px 22px}header{padding:22px 0 8px}.hero,.note{padding:16px 14px}.model{grid-template-columns:1fr;gap:5px;margin:12px 0}.flow{gap:13px}.flow li{font-size:12px;padding:5px 4px;min-height:58px;overflow-wrap:anywhere}.flow li+li:before{left:-13px;width:13px;font-size:12px;top:calc(50% - 9px)}.test{grid-template-columns:1fr}summary{grid-template-columns:24px 1fr 16px;padding:14px 12px;gap:6px}summary b{font-size:16px}summary span:last-of-type{grid-column:2;grid-row:2;text-align:left;font-size:12px}summary:after{grid-column:3;grid-row:1}.body{padding:0 14px 15px}small{font-size:13px}button{padding:5px 11px}#toggle{margin:0}h2{font-size:21px}header p{font-size:16px}.note{font-size:15px}}
+@media print{body{background:white;font-size:11pt}main{max-width:none;padding:0}.control{display:none}.hero,details,.test>div{break-inside:avoid}.note{border:0;padding:6px 0}summary{padding:10px}summary:after{display:none}.body{padding:0 14px 14px}.links a:after{content:"  " attr(href);font-size:9px}*{print-color-adjust:exact}}
+</style><noscript><style>.control{display:none}</style></noscript></head>
+<body><main>
+<header><div class="tiny">GQA &nbsp; / &nbsp; 研究笔记 &nbsp; · &nbsp; 2026.12.13</div>
+<h1>图文推理时，下一轮改变了什么？</h1>
+<p>沿着同一个问题，比较模型怎样选视觉证据、让专家依次计算、传递实体信息，以及决定何时保留原判断。各项分数仅在对应论文内部比较。</p></header>
+<section class="hero"><h2>追踪下一次计算能读到什么</h2>
+<div class="model gold"><strong>CPU 第十轮</strong><ol class="flow"><li>两份已有提案</li><li>查第一端</li><li>传一位 B 或 R</li><li>查第二端并评分</li></ol></div>
+<div class="model"><strong>Chain-of-Experts</strong><ol class="flow"><li>当前词元状态</li><li>第一组专家</li><li>残差更新状态</li><li>重新选下一组</li></ol></div>
+<div class="model"><strong>SceneProp</strong><ol class="flow"><li>对象及关系分数</li><li>关系图约束</li><li>各候选的支持度</li><li>推断对象位置</li></ol></div>
+<div class="model"><strong>GPU-V3 / V4</strong><ol class="flow"><li>实体及关系分数</li><li>合法组合的联合分</li><li>逐边边缘分布</li><li>重读并更新关系分</li></ol></div>
+<p class="muted">图中突出的是模块之间的通道。CPU 第十轮还保留了共享视觉与几何分。V3/V4 的重读作用于已有视觉特征，修订后再回到联合打分。图示按论文和现有代码简化重绘。</p>
+</section>
+<div class="tiny">01 &nbsp; / &nbsp; 对照阅读</div>
+<h2>按你想改动的模块查论文</h2>
+<p class="muted">点击标题查看计算顺序、关键对照和适用边界。建议先读 SceneProp、Chain-of-Experts、OmniMoE-VL 与 Qwen3-VL。</p>
+<div class="control" role="group" aria-label="按机制筛选"><button class="filter" aria-pressed="true">全部</button><button class="filter" aria-pressed="false">绑定</button><button class="filter" aria-pressed="false">专家</button><button class="filter" aria-pressed="false">视觉</button><button class="filter" aria-pressed="false">工业</button><button class="filter" aria-pressed="false">验证</button><button id="toggle">全部展开</button></div><div id="counter" class="tiny" aria-live="polite"></div><details data-cat="绑定" open><summary><em>01</em><span><b>SceneProp</b><small>关系图怎样约束每个实体的落点？</small></span><span>WACV 2026</span></summary><div class="body"><ol class="flow"><li>图像与查询图</li><li>候选区域和位置特征</li><li>对象分、关系分</li><li>图上联合推断</li></ol><p><b>架构</b>图像经 Swin 和 FPN 提取区域特征，加入框的位置编码，再用两层 Transformer 形成关系特征。查询图的每个节点代表要定位的变量。神经网络为节点及每对相连变量打分，马尔可夫随机场把这些分数组合成整套指派的概率。树上用置信传播精确求解，有环时可近似求解。</p><p><b>证据</b>图 3 和 §3.6–3.7。训练时随机抽取生成树，联合优化真值指派及候选框检测。表 1 中，GQA 单物体 R@1 去除关系为 33.4%，完整模型为 53.6%。表 2 要求一条关系两端都定位正确，R@1 为 32.5%。</p><p class="limit"><b>对我们意味着什么</b>该文用 IoU 大于 0.5 判定定位。我们的两跳任务要求三个框号同时命中。不能直接横比。这项结果支持检验关系约束，尚未检验专家切换。</p><div class="links"><a href="https://openaccess.thecvf.com/content/WACV2026/papers/Otani_SceneProp_Combining_Neural_Network_and_Markov_Random_Field_for_Scene-Graph_WACV_2026_paper.pdf#page=4" rel="noopener noreferrer" target="_blank">原始资料</a><a href="https://github.com/KeitaOtani/SceneProp" rel="noopener noreferrer" target="_blank">作者代码</a></div></div></details><details data-cat="绑定" ><summary><em>02</em><span><b>LCGN</b><small>每一轮该向哪些对象收集信息？</small></span><span>ICCV 2019</span></summary><div class="body"><ol class="flow"><li>本轮文字指令</li><li>更新对象间权重</li><li>聚合邻居消息</li><li>更新各对象状态</li></ol><p><b>架构</b>在每个位置保留原始视觉特征与可变的上下文。每轮从问题提取一条软指令，按它和当前对象状态预测有向边权，聚合邻居并更新上下文。下一轮再算边权。这里动态变化的是对象间的信息流。</p><p><b>证据</b>表 5 的 CLEVR-Ref+ 定位消融中，四轮都沿用第一轮连接权重为 71.4%，逐轮更新为 74.8%，不引入文字条件为 65.0%。</p><p class="limit"><b>对我们意味着什么</b>这是合成场景的定位结果。可借用冻结首轮连接的对照，在同一批图中分开检验动态边权和动态专家。</p><div class="links"><a href="https://openaccess.thecvf.com/content_ICCV_2019/papers/Hu_Language-Conditioned_Graph_Networks_for_Relational_Reasoning_ICCV_2019_paper.pdf" rel="noopener noreferrer" target="_blank">原始资料</a></div></div></details><details data-cat="专家" open><summary><em>03</em><span><b>Chain-of-Experts</b><small>同一层内，前一组专家怎样影响后一组？</small></span><span>arXiv · 2025</span></summary><div class="body"><ol class="flow"><li>第一次路由</li><li>4 个专家更新状态</li><li>第二次路由</li><li>再选 4 个专家</li></ol><p><b>架构</b>同一层内复用专家池，每步有自己的路由器。先把所选专家的加权输出加回输入，再用新状态选择下一组专家。两个步骤可以选中相同的专家。</p><p><b>证据</b>图 2 和表 1 对照每步 4 个、执行 2 步与一次选 8 个路由专家。§5.3 图 7 另测沿用首次专家选择、去掉步内残差，两种改动都使验证损失变差。</p><p class="limit"><b>对我们意味着什么</b>这是小规模语言模型实验。调用的路由专家总数近似配平，串行深度和实际延迟不同。可把相同预算下的并行、预排、逐轮选择三者分开。</p><div class="links"><a href="https://arxiv.org/pdf/2506.18945#page=3" rel="noopener noreferrer" target="_blank">原始资料</a></div></div></details><details data-cat="专家" ><summary><em>04</em><span><b>Looped-MoE</b><small>复用同一层，第二遍会选到谁？</small></span><span>arXiv · 2026</span></summary><div class="body"><ol class="flow"><li>输入状态</li><li>共享层与路由器</li><li>更新后的状态</li><li>再次通过共享层</li></ol><p><b>架构</b>一段 Transformer 层循环执行。每个 token 再经过同一物理层时，用已经变化的表示重新计算 Top-k 专家。与 CoE 在同一前馈层内串行不同，循环可以跨过注意力层。</p><p><b>证据</b>《Sparse Layers are Critical to Scaling Looped Language Models》§6.1 图 5。8 选 2 的配置下，除第 7 层外，逐层有 25%–53% 的 token 两轮专家完全不重合，4%–14% 完全相同。</p><p class="limit"><b>对我们意味着什么</b>路由改变证明不同参数有机会被调用。特定专家是否承担实体修订，仍需阻断或交换路由，检查答案及中间实体如何改变。</p><div class="links"><a href="https://arxiv.org/abs/2605.09165" rel="noopener noreferrer" target="_blank">原始资料</a></div></div></details><details data-cat="专家" ><summary><em>05</em><span><b>TempoMoE</b><small>是否必须更换专家才能调节思考？</small></span><span>arXiv · 2026</span></summary><div class="body"><ol class="flow"><li>快慢提示配对</li><li>识别相关专家</li><li>估计输入难度</li><li>调整 Top-k 内权重</li></ol><p><b>架构</b>图像和问题相同，只改快慢推理提示，离线筛出路由表现不同的专家。在输入阶段用路由熵估计难度，在生成阶段重分配原 Top-k 集合内的权重，保持权重总量。</p><p><b>证据</b>图 2 和表 3。Kimi-VL-A3B-Thinking-2506 六项汇总中，原模型 75.6%，硬屏蔽 70.2%，难度自适应重加权 76.8%。作者也做了同层且用量相近的随机专家对照。</p><p class="limit"><b>对我们意味着什么</b>干预主要针对生成长度与任务准确率。对图文定位，需另测每个候选框的得分和最终绑定。只保留一个专家时，集合内归一化重加权没有自由度。</p><div class="links"><a href="https://arxiv.org/abs/2610.25999" rel="noopener noreferrer" target="_blank">原始资料</a></div></div></details><details data-cat="专家" ><summary><em>06</em><span><b>Seeing but Not Thinking</b><small>图像输入会让模型偏离原来的领域专家吗？</small></span><span>ACL 2026 · 浙江大学与阿里巴巴</span></summary><div class="body"><ol class="flow"><li>文字任务参照</li><li>定位领域专家</li><li>调整路由分数</li><li>保留输入依赖选择</li></ol><p><b>架构</b>用领域文字题与通用样本的激活频率差识别专家。推理中给目标专家的路由分数增加与该层分数标准差成比例的偏置，之后再选专家。与 TempoMoE 的选后调权不同，这里可以改变入选集合。</p><p><b>证据</b>§4、表 1–2。Qwen3-VL-30B-A3B 在 MATH-Vision 上由 55.92% 到 57.57%。对照含随机专家和强制把分数升至该层最大值，后者在部分模型上明显退化。</p><p class="limit"><b>对我们意味着什么</b>数学题的领域专家不能直接解释 GQA 中的框错配。可借鉴同语义、不同输入形式的配对干预和随机专家对照。</p><div class="links"><a href="https://aclanthology.org/2026.acl-long.1438/" rel="noopener noreferrer" target="_blank">原始资料</a><a href="https://aclanthology.org/2026.acl-long.1438.pdf#page=6" rel="noopener noreferrer" target="_blank">全文</a></div></div></details><details data-cat="专家" ><summary><em>07</em><span><b>MoE-GRPO</b><small>怎样训练逐层的专家选择？</small></span><span>arXiv · 2026</span></summary><div class="body"><ol class="flow"><li>图像与问题</li><li>采样多条专家路径</li><li>比较组内奖励</li><li>更新路由策略</li></ol><p><b>架构</b>把某层为某个 token 选择专家集合定义为动作。训练时对同一输入随机采样多个选择序列，按同组的相对收益更新路由策略，用模态相关的专家使用统计限制低概率探索。</p><p><b>证据</b>图 1–2 和 §3。作者把 InternVL3.5-1B 转换为 MoE 后做图像与视频任务。采样的是专家路径，普通答案采样并不提供同样的干预。</p><p class="limit"><b>对我们意味着什么</b>当动作仅有 B、R 两种且两路输出都可计算，完整枚举更容易直接获得监督。多步组合很大时，再考虑用随机探索降低枚举成本。</p><div class="links"><a href="https://arxiv.org/abs/2603.24984" rel="noopener noreferrer" target="_blank">原始资料</a></div></div></details><details data-cat="视觉" ><summary><em>08</em><span><b>OmniMoE-VL</b><small>能否让问题决定读取哪一层视觉证据？</small></span><span>arXiv · 2026</span></summary><div class="body"><ol class="flow"><li>图像和问题</li><li>十层视觉特征中选四层</li><li>局部融合与跨层注入</li><li>语言模型计算</li></ol><p><b>架构</b>把视觉编码器的十个深度对齐。问题和图像共同产生一组全局深度权重，选四个深度。该权重既给局部图块融合提供先验，也调节语言层的低秩更新。这是每个图文输入的选择，语言侧仍有逐 token 专家路由。</p><p><b>证据</b>图 2、表 5。固定图像、目标问题及其他输入，同时替换两处路线。同图同义改写的路线让参考答案负对数似然增加 0.01，同图另一问题的路线增加 0.09，单位为 nats/token。数值越大，模型给参考答案的概率越低。</p><p class="limit"><b>对我们意味着什么</b>这是使用标准答案逐 token 评分的结果，不能换算成定位准确率。可移植的是同图换问题、保留目标提示、只交换路线这一干预。</p><div class="links"><a href="https://arxiv.org/abs/2609.32780" rel="noopener noreferrer" target="_blank">原始资料</a></div></div></details><details data-cat="视觉" ><summary><em>09</em><span><b>LoopLook</b><small>在生成答案前，视觉编码器能否再看几轮？</small></span><span>arXiv · 2026</span></summary><div class="body"><ol class="flow"><li>问题和当前图像状态</li><li>循环视觉编码器中后段</li><li>决定是否停止</li><li>逐位置混合多轮表示</li></ol><p><b>架构</b>复用一段视觉编码器。问题、当前视觉摘要和轮次共同控制每层的缩放与偏移。退出门选择计算深度，每个视觉 token 分别组合已执行各轮的表示。语言模型冻结，视觉侧用 LoRA 和调制参数适配。</p><p><b>证据</b>§3，特别是 Mixture-of-Looks。整幅图的退出决策和各位置的历史融合分开。最后一轮的表示不必覆盖所有先前信息。</p><p class="limit"><b>对我们意味着什么</b>循环发生在生成前的视觉端。这不同于根据第二条关系生成的新结论临时再裁图。只有已有排名的 CPU 缓存无法复现视觉编码器更新。</p><div class="links"><a href="https://arxiv.org/abs/2610.30824" rel="noopener noreferrer" target="_blank">原始资料</a></div></div></details><details data-cat="工业" ><summary><em>10</em><span><b>Qwen3-VL</b><small>视觉特征如何进入语言模型，工具反馈如何学？</small></span><span>阿里巴巴 · 技术报告</span></summary><div class="body"><ol class="flow"><li>视觉编码器三层特征</li><li>不同投影器</li><li>加到前三个语言层</li><li>后续生成和工具交互</li></ol><p><b>架构</b>图 1、§2.2 的 DeepStack 把三处中间视觉特征分别投影，加入语言模型前三层的对应视觉位置。§4.5 另述工具训练，先用约一万条定位示例启动 Qwen2.5-VL-32B 视觉代理，再以该代理扩展出约十二万条多轮交互，训练 Qwen3-VL。</p><p><b>证据</b>工具强化学习分别奖励答案正确、反馈解释和推理质量、工具调用次数。报告提到，只用前两项时模型容易退化为总是只调用一次工具。</p><p class="limit"><b>对我们意味着什么</b>固定的跨层注入、工具调用和语言侧的 MoE 分属不同位置。不能由其中一项推出其余两项的因果作用。</p><div class="links"><a href="https://arxiv.org/pdf/2511.21631#page=3" rel="noopener noreferrer" target="_blank">原始资料</a><a href="https://arxiv.org/pdf/2511.21631#page=13" rel="noopener noreferrer" target="_blank">工具训练 §4.5</a></div></div></details><details data-cat="工业" ><summary><em>11</em><span><b>Gemini 3 Flash 与 OpenAI o3 / o4-mini</b><small>重看原图到底增加了什么？</small></span><span>Google 与 OpenAI · 官方说明</span></summary><div class="body"><ol class="flow"><li>提出局部检查</li><li>裁剪、旋转或标记</li><li>返回处理后的图片</li><li>根据结果继续判断</li></ol><p><b>架构</b>Google 公开的 Agentic Vision 通过生成和执行 Python 操作图片，处理后的图片加入上下文。OpenAI 也披露了在推理中使用图像变换工具，支持放大、裁剪和旋转等操作。</p><p><b>证据</b>可以记录模型选取的区域、返回的图像和后续回答。这条路线有机会让模型看到原本在缩放中丢失的细节，也可能只是重新排布已有信息。</p><p class="limit"><b>对我们意味着什么</b>这是系统层公开行为。两家公司在这些说明中都没有给出足以还原内部专家路由的参数级描述。</p><div class="links"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/agentic-vision-gemini-3-flash/" rel="noopener noreferrer" target="_blank">Google 官方说明</a><a href="https://openai.com/index/thinking-with-images/" rel="noopener noreferrer" target="_blank">OpenAI 官方说明</a></div></div></details><details data-cat="视觉" ><summary><em>12</em><span><b>MGPO</b><small>没有额外定位标注，能否学会裁剪？</small></span><span>Findings of ACL 2026</span></summary><div class="body"><ol class="flow"><li>多次采样候选区域</li><li>从原图取回局部</li><li>结合完整历史作答</li><li>用最终答题奖励训练</li></ol><p><b>架构</b>模型先生成坐标，环境根据坐标从原图取回局部。历史中同时保留原图和裁剪图，模型可以继续请求区域或回答。组内比较多条轨迹，策略损失只计算模型生成的内容。</p><p><b>证据</b>图 1 和算法 1。训练信号来自最终答案，额外精确框标注并非这套训练方法的前提。</p><p class="limit"><b>对我们意味着什么</b>最终答对不能证明所选框发挥了作用。对照可替换为同面积随机区域、相同区域低分辨率版本或相同计算量的固定重读。</p><div class="links"><a href="https://aclanthology.org/2026.findings-acl.18/" rel="noopener noreferrer" target="_blank">原始资料</a><a href="https://aclanthology.org/2026.findings-acl.18.pdf" rel="noopener noreferrer" target="_blank">全文</a></div></div></details><details data-cat="验证" ><summary><em>13</em><span><b>From Routing Signals to Selective Review</b><small>怎样利用门控状态决定要不要复查？</small></span><span>arXiv · 2026</span></summary><div class="body"><ol class="flow"><li>目标词跨层路由概率</li><li>线性缺失检测器</li><li>选择是否复查</li><li>原模型回答</li></ol><p><b>架构</b>读取目标词在多个 MoE 层的路由概率，仅额外训练一个有正则化的线性分类器。若目标疑似不在图中，触发针对该目标的复查提示。原模型与原路由器保持冻结。</p><p><b>证据</b>表 2 的 Qwen 目标存在性相关 GQA 评估中，标准回答 66.75%，全量复查 86.25%，选择性复查 89.00%。后两者只差 2.75 个百分点。外部 OBER 上两者只差 0.27 个百分点。</p><p class="limit"><b>对我们意味着什么</b>这是目标缺失审计，评价样本与定位题不同。要把复查本身的效果与选择复查时机的增量分开。</p><div class="links"><a href="https://arxiv.org/abs/2609.38111" rel="noopener noreferrer" target="_blank">原始资料</a></div></div></details><details data-cat="验证" ><summary><em>14</em><span><b>Iterative Visual Thinking · v2</b><small>做出过正确预测，能否自己选出它？</small></span><span>arXiv · 2026 修订版</span></summary><div class="body"><ol class="flow"><li>预测一个框</li><li>画回原图</li><li>观察并修订</li><li>按停止规则交卷</li></ol><p><b>架构</b>用模型自身初始错误构造监督纠错轨迹，再以 IoU 奖励进行强化学习。修订稿重新评估了每轮预测中挑最佳框的做法，要求最终选取规则在推理时看不到标注。</p><p><b>证据</b>表 1 和附录 A。Qwen3-VL-4B 原始单次 Acc@0.5 为 79.6%。利用真值逐题选最佳步得到 82.0%。在修订稿评估的无标签迭代停止规则下，增益消失。</p><p class="limit"><b>对我们意味着什么</b>早期版本摘要容易让人把 82.0% 当成可部署结果。读修订版，报告首轮、最终轮、固定停止策略以及事后择优上限。</p><div class="links"><a href="https://arxiv.org/abs/2606.13156v2" rel="noopener noreferrer" target="_blank">原始资料</a></div></div></details><section class="note">
+<div class="tiny">02 &nbsp; / &nbsp; 对照已有实现</div><h2>屋顶是哪个框？先分清两边各自知道什么</h2>
+<p>第十轮的 chain-24 查询“雪在屋顶上，屋顶在塔下”。在左边的屋顶候选中，5 号排第一，7 号排第二，10 号排第四。右边选中 10 号。两边合计最高分选了 7 号，直接采用右边的 10 号能恢复正确三框。这是选取真实失败案例后的解释，单张图无法确定哪条规则普遍更好。</p>
+<p>再看 48 张与单跳测试不重叠的图片。14 题有冲突，右边正确的 3 题左边都恰好只有两个中间候选。知道当前第一名与右边不符就能找出另一框。这批样本没有机会区分“知道有冲突”和“知道对方指的是谁”对整条链的额外贡献。</p>
+<h3>已有计算可以拆出一个可检查的信号</h3>
+<p>在 GPU-V3/V4 的三框联合打分中，令 a、m、c 分别为雪、屋顶、塔的框号，u 为相应实体的单框分，r 为每条关系的对数似然。以 Z 表示所有合法三框组合的归一化常数。对合法且可以补全的左边框对，按当前得分归一化得到的边缘概率满足下式。</p>
+<div class="eq">右侧贡献 d(a,m) = log ∑<sub>c 合法</sub> exp [ u<sub>塔</sub>(c) + r<sub>下方</sub>(m,c) ]<br>
+log P(a,m | 图文查询) = u<sub>雪</sub>(a) + u<sub>屋顶</sub>(m) + r<sub>在上</sub>(a,m) + d(a,m) − log Z</div>
+<p>式中 c 必须是有效框，且与 a、m 不同。因此右侧贡献仍依赖 a 的排除条件。它不含左边得分，屋顶自身的分数也只计算一次。若把这个量单列出来，应作为修订器的观察输入，直接再加进原分数会重复计入右边证据。</p>
+<p class="muted">这是根据本项目现有代码推导的分解。它保留既有信息，不提供新像素，也不证明显式分开后必然更好。CPU 第十轮的两边分数相加取最大值采用另一种打分和约束。</p>
+<div class="test">
+<div><h3>① 固定专家，换消息</h3>固定视觉特征、候选、专家计划和计算轮次。比较只给冲突标记、给按原框号对齐的候选分、在同一题内打乱候选对应关系。所有条件都不提供标注。</div>
+<div><h3>② 固定消息接口，换路由</h3>用同一份专家池和信息权限，比较一次选完、首轮选定后锁住、每轮用新状态重选。配平每题的总调用数，单列延迟。</div>
+<div><h3>③ 评估能否主动修订</h3>在新图上同时报告首轮、末轮、无标签停止及事后最优上限。按发送侧正误、候选数和真值原排名分层，同时记修复与误改。分层只用于评估。</div>
+</div>
+<p class="muted">以上三项是建议的对照实验。本次仅做文献和代码核查，未新增训练结果。若调换消息后总体边缘分布仍包含原始消息，应把测试解释为对新增输入通道的依赖检验。要检验整个右边的作用，还需在联合计算前干预右边因子并重新计算后续状态。</p>
+</section>
+<footer>来源范围包括会议论文、作者预印本、模型技术报告与企业公开说明。所有架构图均为简化示意，按条目可打开原始资料。项目对照使用 GPU-V3 核心模型、GPU-V4 原语实现与第十轮 GQA 控制报告。记录日期为 2026 年 12 月 13 日。</footer>
+</main>
+<script>
+const cards = [...document.querySelectorAll('details')], tabs = [...document.querySelectorAll('.filter')],toggleButton = document.getElementById('toggle');
+function visibleCards(){return cards.filter(card=>!card.hidden)}
+function refresh(){const ls=visibleCards(); document.querySelector('#counter').textContent='当前显示 '+ls.length+' / '+cards.length+' 组资料';toggleButton.textContent=ls.every(c=>c.open)?'全部收起':'全部展开'}
+tabs.forEach(button=>button.onclick=()=>{tabs.forEach(t=>t.setAttribute('aria-pressed',t===button?'true':'false'));const name=button.textContent;cards.forEach(c=>{c.hidden=name!=='全部'&&c.dataset.cat!==name;if(name!=='全部')c.open=!c.hidden;else c.open=[0,2].includes(cards.indexOf(c))});refresh()});
+toggleButton.onclick=()=>{const ls=visibleCards(), target=!ls.every(c=>c.open);ls.forEach(c=>c.open=target);refresh()};
+cards.forEach(c=>c.ontoggle=refresh);refresh();
+let prev;window.addEventListener('beforeprint',()=>{prev=cards.map(c=>[c.hidden,c.open]);cards.forEach(c=>{c.hidden=false;c.open=true})});window.addEventListener('afterprint',()=>{if(prev)cards.forEach((c,i)=>{[c.hidden,c.open]=prev[i]})})
+</script></body></html>

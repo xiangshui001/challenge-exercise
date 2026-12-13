@@ -1,0 +1,17 @@
+split,group,version,n,correct,name_mismatch,color_mismatch,same_class_wrong_instance,crossed_valid_roles
+test,all,preliminary_failure,320,98,200,7,15,0
+test,all,verified_failure,320,100,193,8,18,1
+test,both_wrong,preliminary_failure,205,0,184,7,14,0
+test,both_wrong,verified_failure,205,0,179,8,17,1
+test,agree,preliminary_failure,170,67,89,4,10,0
+test,agree,verified_failure,170,67,89,4,10,0
+test,disagree,preliminary_failure,150,31,111,3,5,0
+test,disagree,verified_failure,150,33,104,4,8,1
+chain,all,preliminary_failure,99,21,77,0,1,0
+chain,all,verified_failure,99,19,78,0,2,0
+chain,both_wrong,preliminary_failure,73,0,72,0,1,0
+chain,both_wrong,verified_failure,73,0,71,0,2,0
+chain,agree,preliminary_failure,42,7,34,0,1,0
+chain,agree,verified_failure,42,7,34,0,1,0
+chain,disagree,preliminary_failure,57,14,43,0,0,0
+chain,disagree,verified_failure,57,12,44,0,1,0
