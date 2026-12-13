@@ -1,0 +1,6 @@
+task,n,E_singleton,R_singleton,E_forced,R_forced,both_forced,E_alone_forced,R_alone_forced,neither_forced,expected_E,expected_R,multiple_gold,middle_competition,endpoints_fixed_competition
+single,320,209,156,218,170,118,100,52,50,257.41075036075034,231.77463924963925,28,0,0
+chain,99,58,71,62,79,47,15,32,5,75.42511904761905,88.0,8,14,15
+single_dup,111,0,41,9,55,3,6,52,50,48.41075036075036,79.01587301587301,28,0,0
+held,56,30,49,32,52,29,3,23,1,41.37261904761905,54.0,3,8,9
+chain_main,51,34,28,36,33,22,14,11,4,40.88583333333333,41.0,5,6,6

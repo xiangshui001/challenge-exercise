@@ -1,0 +1,11 @@
+split,first,subset,right,reference,fix,harm,net,p
+0,S,without_test_192,128,124,4,0,4,0.125
+0,O,without_test_192,126,124,4,2,2,0.6875
+1,S,without_test_192,129,125,4,0,4,0.125
+1,O,without_test_192,128,125,5,2,3,0.453125
+2,S,without_test_192,128,127,3,2,1,1.0
+2,O,without_test_192,129,125,4,0,4,0.125
+3,S,without_test_192,129,127,2,0,2,0.5
+3,O,without_test_192,127,126,2,1,1,1.0
+4,S,without_test_192,128,127,3,2,1,1.0
+4,O,without_test_192,128,125,3,0,3,0.25

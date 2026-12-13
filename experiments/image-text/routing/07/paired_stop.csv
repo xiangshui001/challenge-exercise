@@ -1,0 +1,5 @@
+reference_policy,fix,harm,net,score,reference,p_paired,delta_pp,low,high
+all,3,1,2,124,122,0.625,0.625,-0.625,1.875
+first,12,0,12,124,112,0.000488,3.75,1.875,5.9375
+pre_same_n,3,0,3,124,121,0.25,0.9375,0.0,2.1875
+pre_same_cost,3,0,3,124,121,0.25,0.9375,0.0,2.1875

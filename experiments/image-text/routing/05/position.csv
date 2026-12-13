@@ -1,0 +1,10 @@
+pool,source,correct,fix,harm,changed,net,open_answers,open_right
+two,base,100,2,2,14,0,0,0
+two,shared,103,6,3,33,3,0,0
+two,relation,103,6,3,33,3,0,0
+cross,base,102,4,2,18,2,9,2
+cross,shared,105,8,3,37,5,6,2
+cross,relation,104,7,3,36,4,6,1
+top5,base,110,18,8,92,10,83,16
+top5,shared,122,28,6,101,22,79,23
+top5,relation,120,28,8,103,20,82,23

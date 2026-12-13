@@ -1,0 +1,1660 @@
+{
+  "runs": {
+    "base": {
+      "hard": {
+        "n": 150,
+        "rank": 96,
+        "three": 32,
+        "ref_yes": 197,
+        "foil_yes": 62,
+        "foil_no": 88
+      },
+      "replace_att": {
+        "n": 30,
+        "rank": 23,
+        "three": 9,
+        "ref_yes": 39,
+        "foil_yes": 10,
+        "foil_no": 20
+      },
+      "replace_obj": {
+        "n": 30,
+        "rank": 28,
+        "three": 12,
+        "ref_yes": 40,
+        "foil_yes": 6,
+        "foil_no": 24
+      },
+      "replace_rel": {
+        "n": 30,
+        "rank": 18,
+        "three": 7,
+        "ref_yes": 37,
+        "foil_yes": 11,
+        "foil_no": 19
+      },
+      "swap_att": {
+        "n": 30,
+        "rank": 15,
+        "three": 3,
+        "ref_yes": 40,
+        "foil_yes": 16,
+        "foil_no": 14
+      },
+      "swap_obj": {
+        "n": 30,
+        "rank": 12,
+        "three": 1,
+        "ref_yes": 41,
+        "foil_yes": 19,
+        "foil_no": 11
+      },
+      "held": {
+        "n": 192,
+        "rank": 81,
+        "both": 1,
+        "pos_yes": 14,
+        "foil_yes": 16,
+        "wrong_image_rank": 65
+      },
+      "action": {
+        "n": 96,
+        "rank": 30,
+        "both": 0,
+        "pos_yes": 6,
+        "foil_yes": 7,
+        "wrong_image_rank": 20
+      },
+      "space": {
+        "n": 96,
+        "rank": 51,
+        "both": 1,
+        "pos_yes": 8,
+        "foil_yes": 9,
+        "wrong_image_rank": 45
+      },
+      "real": {
+        "n": 3,
+        "four": 0,
+        "cells": 6,
+        "flips": 0,
+        "both_images_rank": 1
+      },
+      "geometry": {
+        "n": 64,
+        "four": 0,
+        "cells": 128,
+        "flips": 0,
+        "both_images_rank": 3
+      },
+      "retrieval": {
+        "i2t": {
+          "1": 891,
+          "5": 980,
+          "10": 993
+        },
+        "t2i": {
+          "1": 3733,
+          "5": 4615,
+          "10": 4781
+        }
+      }
+    },
+    "A-41": {
+      "hard": {
+        "n": 150,
+        "rank": 101,
+        "three": 26,
+        "ref_yes": 285,
+        "foil_yes": 116,
+        "foil_no": 34
+      },
+      "replace_att": {
+        "n": 30,
+        "rank": 23,
+        "three": 9,
+        "ref_yes": 57,
+        "foil_yes": 19,
+        "foil_no": 11
+      },
+      "replace_obj": {
+        "n": 30,
+        "rank": 29,
+        "three": 11,
+        "ref_yes": 59,
+        "foil_yes": 18,
+        "foil_no": 12
+      },
+      "replace_rel": {
+        "n": 30,
+        "rank": 17,
+        "three": 3,
+        "ref_yes": 57,
+        "foil_yes": 26,
+        "foil_no": 4
+      },
+      "swap_att": {
+        "n": 30,
+        "rank": 18,
+        "three": 3,
+        "ref_yes": 55,
+        "foil_yes": 25,
+        "foil_no": 5
+      },
+      "swap_obj": {
+        "n": 30,
+        "rank": 14,
+        "three": 0,
+        "ref_yes": 57,
+        "foil_yes": 28,
+        "foil_no": 2
+      },
+      "held": {
+        "n": 192,
+        "rank": 142,
+        "both": 24,
+        "pos_yes": 173,
+        "foil_yes": 151,
+        "wrong_image_rank": 138
+      },
+      "action": {
+        "n": 96,
+        "rank": 94,
+        "both": 20,
+        "pos_yes": 90,
+        "foil_yes": 70,
+        "wrong_image_rank": 91
+      },
+      "space": {
+        "n": 96,
+        "rank": 48,
+        "both": 4,
+        "pos_yes": 83,
+        "foil_yes": 81,
+        "wrong_image_rank": 47
+      },
+      "real": {
+        "n": 3,
+        "four": 0,
+        "cells": 6,
+        "flips": 0,
+        "both_images_rank": 1
+      },
+      "geometry": {
+        "n": 64,
+        "four": 0,
+        "cells": 128,
+        "flips": 0,
+        "both_images_rank": 2
+      },
+      "retrieval": {
+        "i2t": {
+          "1": 874,
+          "5": 974,
+          "10": 993
+        },
+        "t2i": {
+          "1": 3847,
+          "5": 4682,
+          "10": 4822
+        }
+      }
+    },
+    "B-41": {
+      "hard": {
+        "n": 150,
+        "rank": 96,
+        "three": 22,
+        "ref_yes": 254,
+        "foil_yes": 102,
+        "foil_no": 48
+      },
+      "replace_att": {
+        "n": 30,
+        "rank": 20,
+        "three": 7,
+        "ref_yes": 53,
+        "foil_yes": 18,
+        "foil_no": 12
+      },
+      "replace_obj": {
+        "n": 30,
+        "rank": 29,
+        "three": 11,
+        "ref_yes": 52,
+        "foil_yes": 14,
+        "foil_no": 16
+      },
+      "replace_rel": {
+        "n": 30,
+        "rank": 17,
+        "three": 4,
+        "ref_yes": 49,
+        "foil_yes": 21,
+        "foil_no": 9
+      },
+      "swap_att": {
+        "n": 30,
+        "rank": 15,
+        "three": 0,
+        "ref_yes": 49,
+        "foil_yes": 23,
+        "foil_no": 7
+      },
+      "swap_obj": {
+        "n": 30,
+        "rank": 15,
+        "three": 0,
+        "ref_yes": 51,
+        "foil_yes": 26,
+        "foil_no": 4
+      },
+      "held": {
+        "n": 192,
+        "rank": 141,
+        "both": 101,
+        "pos_yes": 135,
+        "foil_yes": 50,
+        "wrong_image_rank": 138
+      },
+      "action": {
+        "n": 96,
+        "rank": 96,
+        "both": 92,
+        "pos_yes": 94,
+        "foil_yes": 2,
+        "wrong_image_rank": 96
+      },
+      "space": {
+        "n": 96,
+        "rank": 45,
+        "both": 9,
+        "pos_yes": 41,
+        "foil_yes": 48,
+        "wrong_image_rank": 42
+      },
+      "real": {
+        "n": 3,
+        "four": 0,
+        "cells": 6,
+        "flips": 0,
+        "both_images_rank": 0
+      },
+      "geometry": {
+        "n": 64,
+        "four": 0,
+        "cells": 128,
+        "flips": 0,
+        "both_images_rank": 4
+      },
+      "retrieval": {
+        "i2t": {
+          "1": 836,
+          "5": 969,
+          "10": 992
+        },
+        "t2i": {
+          "1": 3810,
+          "5": 4654,
+          "10": 4815
+        }
+      }
+    },
+    "A-42": {
+      "hard": {
+        "n": 150,
+        "rank": 93,
+        "three": 27,
+        "ref_yes": 282,
+        "foil_yes": 113,
+        "foil_no": 37
+      },
+      "replace_att": {
+        "n": 30,
+        "rank": 21,
+        "three": 8,
+        "ref_yes": 57,
+        "foil_yes": 20,
+        "foil_no": 10
+      },
+      "replace_obj": {
+        "n": 30,
+        "rank": 28,
+        "three": 11,
+        "ref_yes": 59,
+        "foil_yes": 18,
+        "foil_no": 12
+      },
+      "replace_rel": {
+        "n": 30,
+        "rank": 16,
+        "three": 4,
+        "ref_yes": 55,
+        "foil_yes": 24,
+        "foil_no": 6
+      },
+      "swap_att": {
+        "n": 30,
+        "rank": 15,
+        "three": 4,
+        "ref_yes": 56,
+        "foil_yes": 24,
+        "foil_no": 6
+      },
+      "swap_obj": {
+        "n": 30,
+        "rank": 13,
+        "three": 0,
+        "ref_yes": 55,
+        "foil_yes": 27,
+        "foil_no": 3
+      },
+      "held": {
+        "n": 192,
+        "rank": 140,
+        "both": 36,
+        "pos_yes": 174,
+        "foil_yes": 139,
+        "wrong_image_rank": 135
+      },
+      "action": {
+        "n": 96,
+        "rank": 94,
+        "both": 31,
+        "pos_yes": 91,
+        "foil_yes": 60,
+        "wrong_image_rank": 90
+      },
+      "space": {
+        "n": 96,
+        "rank": 46,
+        "both": 5,
+        "pos_yes": 83,
+        "foil_yes": 79,
+        "wrong_image_rank": 45
+      },
+      "real": {
+        "n": 3,
+        "four": 0,
+        "cells": 6,
+        "flips": 0,
+        "both_images_rank": 0
+      },
+      "geometry": {
+        "n": 64,
+        "four": 0,
+        "cells": 128,
+        "flips": 0,
+        "both_images_rank": 2
+      },
+      "retrieval": {
+        "i2t": {
+          "1": 880,
+          "5": 977,
+          "10": 991
+        },
+        "t2i": {
+          "1": 3824,
+          "5": 4667,
+          "10": 4824
+        }
+      }
+    },
+    "B-42": {
+      "hard": {
+        "n": 150,
+        "rank": 91,
+        "three": 23,
+        "ref_yes": 249,
+        "foil_yes": 99,
+        "foil_no": 51
+      },
+      "replace_att": {
+        "n": 30,
+        "rank": 19,
+        "three": 7,
+        "ref_yes": 53,
+        "foil_yes": 18,
+        "foil_no": 12
+      },
+      "replace_obj": {
+        "n": 30,
+        "rank": 29,
+        "three": 11,
+        "ref_yes": 49,
+        "foil_yes": 13,
+        "foil_no": 17
+      },
+      "replace_rel": {
+        "n": 30,
+        "rank": 13,
+        "three": 4,
+        "ref_yes": 49,
+        "foil_yes": 20,
+        "foil_no": 10
+      },
+      "swap_att": {
+        "n": 30,
+        "rank": 16,
+        "three": 1,
+        "ref_yes": 48,
+        "foil_yes": 22,
+        "foil_no": 8
+      },
+      "swap_obj": {
+        "n": 30,
+        "rank": 14,
+        "three": 0,
+        "ref_yes": 50,
+        "foil_yes": 26,
+        "foil_no": 4
+      },
+      "held": {
+        "n": 192,
+        "rank": 142,
+        "both": 100,
+        "pos_yes": 125,
+        "foil_yes": 40,
+        "wrong_image_rank": 137
+      },
+      "action": {
+        "n": 96,
+        "rank": 96,
+        "both": 92,
+        "pos_yes": 93,
+        "foil_yes": 1,
+        "wrong_image_rank": 96
+      },
+      "space": {
+        "n": 96,
+        "rank": 46,
+        "both": 8,
+        "pos_yes": 32,
+        "foil_yes": 39,
+        "wrong_image_rank": 41
+      },
+      "real": {
+        "n": 3,
+        "four": 0,
+        "cells": 6,
+        "flips": 0,
+        "both_images_rank": 0
+      },
+      "geometry": {
+        "n": 64,
+        "four": 0,
+        "cells": 128,
+        "flips": 0,
+        "both_images_rank": 5
+      },
+      "retrieval": {
+        "i2t": {
+          "1": 829,
+          "5": 965,
+          "10": 988
+        },
+        "t2i": {
+          "1": 3793,
+          "5": 4646,
+          "10": 4808
+        }
+      }
+    },
+    "A-43": {
+      "hard": {
+        "n": 150,
+        "rank": 98,
+        "three": 25,
+        "ref_yes": 284,
+        "foil_yes": 117,
+        "foil_no": 33
+      },
+      "replace_att": {
+        "n": 30,
+        "rank": 21,
+        "three": 9,
+        "ref_yes": 57,
+        "foil_yes": 20,
+        "foil_no": 10
+      },
+      "replace_obj": {
+        "n": 30,
+        "rank": 27,
+        "three": 10,
+        "ref_yes": 59,
+        "foil_yes": 19,
+        "foil_no": 11
+      },
+      "replace_rel": {
+        "n": 30,
+        "rank": 18,
+        "three": 3,
+        "ref_yes": 56,
+        "foil_yes": 25,
+        "foil_no": 5
+      },
+      "swap_att": {
+        "n": 30,
+        "rank": 18,
+        "three": 3,
+        "ref_yes": 55,
+        "foil_yes": 25,
+        "foil_no": 5
+      },
+      "swap_obj": {
+        "n": 30,
+        "rank": 14,
+        "three": 0,
+        "ref_yes": 57,
+        "foil_yes": 28,
+        "foil_no": 2
+      },
+      "held": {
+        "n": 192,
+        "rank": 142,
+        "both": 31,
+        "pos_yes": 173,
+        "foil_yes": 145,
+        "wrong_image_rank": 137
+      },
+      "action": {
+        "n": 96,
+        "rank": 95,
+        "both": 27,
+        "pos_yes": 90,
+        "foil_yes": 63,
+        "wrong_image_rank": 91
+      },
+      "space": {
+        "n": 96,
+        "rank": 47,
+        "both": 4,
+        "pos_yes": 83,
+        "foil_yes": 82,
+        "wrong_image_rank": 46
+      },
+      "real": {
+        "n": 3,
+        "four": 0,
+        "cells": 6,
+        "flips": 0,
+        "both_images_rank": 1
+      },
+      "geometry": {
+        "n": 64,
+        "four": 0,
+        "cells": 128,
+        "flips": 0,
+        "both_images_rank": 2
+      },
+      "retrieval": {
+        "i2t": {
+          "1": 883,
+          "5": 979,
+          "10": 992
+        },
+        "t2i": {
+          "1": 3835,
+          "5": 4672,
+          "10": 4824
+        }
+      }
+    },
+    "B-43": {
+      "hard": {
+        "n": 150,
+        "rank": 97,
+        "three": 25,
+        "ref_yes": 257,
+        "foil_yes": 101,
+        "foil_no": 49
+      },
+      "replace_att": {
+        "n": 30,
+        "rank": 20,
+        "three": 7,
+        "ref_yes": 53,
+        "foil_yes": 18,
+        "foil_no": 12
+      },
+      "replace_obj": {
+        "n": 30,
+        "rank": 29,
+        "three": 11,
+        "ref_yes": 53,
+        "foil_yes": 15,
+        "foil_no": 15
+      },
+      "replace_rel": {
+        "n": 30,
+        "rank": 17,
+        "three": 4,
+        "ref_yes": 50,
+        "foil_yes": 21,
+        "foil_no": 9
+      },
+      "swap_att": {
+        "n": 30,
+        "rank": 15,
+        "three": 3,
+        "ref_yes": 49,
+        "foil_yes": 21,
+        "foil_no": 9
+      },
+      "swap_obj": {
+        "n": 30,
+        "rank": 16,
+        "three": 0,
+        "ref_yes": 52,
+        "foil_yes": 26,
+        "foil_no": 4
+      },
+      "held": {
+        "n": 192,
+        "rank": 142,
+        "both": 98,
+        "pos_yes": 139,
+        "foil_yes": 55,
+        "wrong_image_rank": 138
+      },
+      "action": {
+        "n": 96,
+        "rank": 96,
+        "both": 93,
+        "pos_yes": 95,
+        "foil_yes": 2,
+        "wrong_image_rank": 96
+      },
+      "space": {
+        "n": 96,
+        "rank": 46,
+        "both": 5,
+        "pos_yes": 44,
+        "foil_yes": 53,
+        "wrong_image_rank": 42
+      },
+      "real": {
+        "n": 3,
+        "four": 0,
+        "cells": 6,
+        "flips": 0,
+        "both_images_rank": 0
+      },
+      "geometry": {
+        "n": 64,
+        "four": 0,
+        "cells": 128,
+        "flips": 0,
+        "both_images_rank": 3
+      },
+      "retrieval": {
+        "i2t": {
+          "1": 829,
+          "5": 970,
+          "10": 991
+        },
+        "t2i": {
+          "1": 3804,
+          "5": 4663,
+          "10": 4812
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "41": {
+      "base": {
+        "hard": {
+          "repair": 11,
+          "regress": 11,
+          "n": 150,
+          "delta": 0.0,
+          "ci": [
+            -0.06,
+            0.06
+          ],
+          "p": 1.0
+        },
+        "replace_att": {
+          "repair": 1,
+          "regress": 4,
+          "n": 30,
+          "delta": -0.1,
+          "ci": [
+            -0.23333333333333334,
+            0.03333333333333333
+          ],
+          "p": 0.375
+        },
+        "replace_obj": {
+          "repair": 1,
+          "regress": 0,
+          "n": 30,
+          "delta": 0.03333333333333333,
+          "ci": [
+            0.0,
+            0.1
+          ],
+          "p": 1.0
+        },
+        "replace_rel": {
+          "repair": 2,
+          "regress": 3,
+          "n": 30,
+          "delta": -0.03333333333333333,
+          "ci": [
+            -0.16666666666666666,
+            0.1
+          ],
+          "p": 1.0
+        },
+        "swap_att": {
+          "repair": 2,
+          "regress": 2,
+          "n": 30,
+          "delta": 0.0,
+          "ci": [
+            -0.13333333333333333,
+            0.13333333333333333
+          ],
+          "p": 1.0
+        },
+        "swap_obj": {
+          "repair": 5,
+          "regress": 2,
+          "n": 30,
+          "delta": 0.1,
+          "ci": [
+            -0.06666666666666667,
+            0.26666666666666666
+          ],
+          "p": 0.453125
+        },
+        "held": {
+          "repair": 81,
+          "regress": 21,
+          "n": 192,
+          "delta": 0.3125,
+          "ci": [
+            0.18987017202207077,
+            0.42788461538461536
+          ],
+          "p": 1.709865174269227e-09
+        },
+        "action": {
+          "repair": 66,
+          "regress": 0,
+          "n": 96,
+          "delta": 0.6875,
+          "ci": [
+            0.5853593668915412,
+            0.7746510595102144
+          ],
+          "p": 2.710505431213761e-20
+        },
+        "space": {
+          "repair": 15,
+          "regress": 21,
+          "n": 96,
+          "delta": -0.0625,
+          "ci": [
+            -0.16346590909090908,
+            0.056818181818181816
+          ],
+          "p": 0.40503224614076316
+        },
+        "real": {
+          "repair": 0,
+          "regress": 0,
+          "n": 3,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        },
+        "geometry": {
+          "repair": 0,
+          "regress": 0,
+          "n": 64,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        }
+      },
+      "A-41": {
+        "hard": {
+          "repair": 6,
+          "regress": 11,
+          "n": 150,
+          "delta": -0.03333333333333333,
+          "ci": [
+            -0.08666666666666667,
+            0.02
+          ],
+          "p": 0.332305908203125
+        },
+        "replace_att": {
+          "repair": 0,
+          "regress": 3,
+          "n": 30,
+          "delta": -0.1,
+          "ci": [
+            -0.2,
+            0.0
+          ],
+          "p": 0.25
+        },
+        "replace_obj": {
+          "repair": 0,
+          "regress": 0,
+          "n": 30,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        },
+        "replace_rel": {
+          "repair": 3,
+          "regress": 3,
+          "n": 30,
+          "delta": 0.0,
+          "ci": [
+            -0.16666666666666666,
+            0.16666666666666666
+          ],
+          "p": 1.0
+        },
+        "swap_att": {
+          "repair": 0,
+          "regress": 3,
+          "n": 30,
+          "delta": -0.1,
+          "ci": [
+            -0.23333333333333334,
+            0.0
+          ],
+          "p": 0.25
+        },
+        "swap_obj": {
+          "repair": 3,
+          "regress": 2,
+          "n": 30,
+          "delta": 0.03333333333333333,
+          "ci": [
+            -0.1,
+            0.16666666666666666
+          ],
+          "p": 1.0
+        },
+        "held": {
+          "repair": 10,
+          "regress": 11,
+          "n": 192,
+          "delta": -0.005208333333333333,
+          "ci": [
+            -0.04666666666666667,
+            0.04191966534221272
+          ],
+          "p": 1.0
+        },
+        "action": {
+          "repair": 2,
+          "regress": 0,
+          "n": 96,
+          "delta": 0.020833333333333332,
+          "ci": [
+            0.0,
+            0.07692307692307693
+          ],
+          "p": 0.5
+        },
+        "space": {
+          "repair": 8,
+          "regress": 11,
+          "n": 96,
+          "delta": -0.03125,
+          "ci": [
+            -0.10084033613445378,
+            0.05102694924123486
+          ],
+          "p": 0.6476058959960938
+        },
+        "real": {
+          "repair": 0,
+          "regress": 0,
+          "n": 3,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        },
+        "geometry": {
+          "repair": 0,
+          "regress": 0,
+          "n": 64,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        }
+      }
+    },
+    "42": {
+      "base": {
+        "hard": {
+          "repair": 9,
+          "regress": 14,
+          "n": 150,
+          "delta": -0.03333333333333333,
+          "ci": [
+            -0.09333333333333334,
+            0.02666666666666667
+          ],
+          "p": 0.4048728942871094
+        },
+        "replace_att": {
+          "repair": 1,
+          "regress": 5,
+          "n": 30,
+          "delta": -0.13333333333333333,
+          "ci": [
+            -0.3,
+            0.0
+          ],
+          "p": 0.21875
+        },
+        "replace_obj": {
+          "repair": 1,
+          "regress": 0,
+          "n": 30,
+          "delta": 0.03333333333333333,
+          "ci": [
+            0.0,
+            0.1
+          ],
+          "p": 1.0
+        },
+        "replace_rel": {
+          "repair": 0,
+          "regress": 5,
+          "n": 30,
+          "delta": -0.16666666666666666,
+          "ci": [
+            -0.3,
+            -0.03333333333333333
+          ],
+          "p": 0.0625
+        },
+        "swap_att": {
+          "repair": 2,
+          "regress": 1,
+          "n": 30,
+          "delta": 0.03333333333333333,
+          "ci": [
+            -0.06666666666666667,
+            0.13333333333333333
+          ],
+          "p": 1.0
+        },
+        "swap_obj": {
+          "repair": 5,
+          "regress": 3,
+          "n": 30,
+          "delta": 0.06666666666666667,
+          "ci": [
+            -0.1,
+            0.26666666666666666
+          ],
+          "p": 0.7265625
+        },
+        "held": {
+          "repair": 82,
+          "regress": 21,
+          "n": 192,
+          "delta": 0.3177083333333333,
+          "ci": [
+            0.19191573266915732,
+            0.43243511368511367
+          ],
+          "p": 1.0696750216702926e-09
+        },
+        "action": {
+          "repair": 66,
+          "regress": 0,
+          "n": 96,
+          "delta": 0.6875,
+          "ci": [
+            0.5853593668915412,
+            0.7746510595102144
+          ],
+          "p": 2.710505431213761e-20
+        },
+        "space": {
+          "repair": 16,
+          "regress": 21,
+          "n": 96,
+          "delta": -0.052083333333333336,
+          "ci": [
+            -0.15789473684210525,
+            0.06863590263691671
+          ],
+          "p": 0.5113757815852296
+        },
+        "real": {
+          "repair": 0,
+          "regress": 0,
+          "n": 3,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        },
+        "geometry": {
+          "repair": 0,
+          "regress": 0,
+          "n": 64,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        }
+      },
+      "A-42": {
+        "hard": {
+          "repair": 6,
+          "regress": 8,
+          "n": 150,
+          "delta": -0.013333333333333334,
+          "ci": [
+            -0.06,
+            0.03333333333333333
+          ],
+          "p": 0.79052734375
+        },
+        "replace_att": {
+          "repair": 0,
+          "regress": 2,
+          "n": 30,
+          "delta": -0.06666666666666667,
+          "ci": [
+            -0.16666666666666666,
+            0.0
+          ],
+          "p": 0.5
+        },
+        "replace_obj": {
+          "repair": 1,
+          "regress": 0,
+          "n": 30,
+          "delta": 0.03333333333333333,
+          "ci": [
+            0.0,
+            0.1
+          ],
+          "p": 1.0
+        },
+        "replace_rel": {
+          "repair": 1,
+          "regress": 4,
+          "n": 30,
+          "delta": -0.1,
+          "ci": [
+            -0.23333333333333334,
+            0.03333333333333333
+          ],
+          "p": 0.375
+        },
+        "swap_att": {
+          "repair": 1,
+          "regress": 0,
+          "n": 30,
+          "delta": 0.03333333333333333,
+          "ci": [
+            0.0,
+            0.1
+          ],
+          "p": 1.0
+        },
+        "swap_obj": {
+          "repair": 3,
+          "regress": 2,
+          "n": 30,
+          "delta": 0.03333333333333333,
+          "ci": [
+            -0.1,
+            0.16666666666666666
+          ],
+          "p": 1.0
+        },
+        "held": {
+          "repair": 12,
+          "regress": 10,
+          "n": 192,
+          "delta": 0.010416666666666666,
+          "ci": [
+            -0.029411764705882353,
+            0.05464684772857023
+          ],
+          "p": 0.8318119049072266
+        },
+        "action": {
+          "repair": 2,
+          "regress": 0,
+          "n": 96,
+          "delta": 0.020833333333333332,
+          "ci": [
+            0.0,
+            0.07692307692307693
+          ],
+          "p": 0.5
+        },
+        "space": {
+          "repair": 10,
+          "regress": 10,
+          "n": 96,
+          "delta": 0.0,
+          "ci": [
+            -0.07042253521126761,
+            0.07692307692307693
+          ],
+          "p": 1.0
+        },
+        "real": {
+          "repair": 0,
+          "regress": 0,
+          "n": 3,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        },
+        "geometry": {
+          "repair": 0,
+          "regress": 0,
+          "n": 64,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        }
+      }
+    },
+    "43": {
+      "base": {
+        "hard": {
+          "repair": 11,
+          "regress": 10,
+          "n": 150,
+          "delta": 0.006666666666666667,
+          "ci": [
+            -0.05333333333333334,
+            0.06666666666666667
+          ],
+          "p": 1.0
+        },
+        "replace_att": {
+          "repair": 1,
+          "regress": 4,
+          "n": 30,
+          "delta": -0.1,
+          "ci": [
+            -0.23333333333333334,
+            0.03333333333333333
+          ],
+          "p": 0.375
+        },
+        "replace_obj": {
+          "repair": 1,
+          "regress": 0,
+          "n": 30,
+          "delta": 0.03333333333333333,
+          "ci": [
+            0.0,
+            0.1
+          ],
+          "p": 1.0
+        },
+        "replace_rel": {
+          "repair": 1,
+          "regress": 2,
+          "n": 30,
+          "delta": -0.03333333333333333,
+          "ci": [
+            -0.13333333333333333,
+            0.06666666666666667
+          ],
+          "p": 1.0
+        },
+        "swap_att": {
+          "repair": 2,
+          "regress": 2,
+          "n": 30,
+          "delta": 0.0,
+          "ci": [
+            -0.13333333333333333,
+            0.13333333333333333
+          ],
+          "p": 1.0
+        },
+        "swap_obj": {
+          "repair": 6,
+          "regress": 2,
+          "n": 30,
+          "delta": 0.13333333333333333,
+          "ci": [
+            -0.03333333333333333,
+            0.3
+          ],
+          "p": 0.2890625
+        },
+        "held": {
+          "repair": 81,
+          "regress": 20,
+          "n": 192,
+          "delta": 0.3177083333333333,
+          "ci": [
+            0.19810961593717077,
+            0.42995289855072466
+          ],
+          "p": 6.93092578965037e-10
+        },
+        "action": {
+          "repair": 66,
+          "regress": 0,
+          "n": 96,
+          "delta": 0.6875,
+          "ci": [
+            0.5853593668915412,
+            0.7746510595102144
+          ],
+          "p": 2.710505431213761e-20
+        },
+        "space": {
+          "repair": 15,
+          "regress": 20,
+          "n": 96,
+          "delta": -0.052083333333333336,
+          "ci": [
+            -0.15217908902691513,
+            0.06666666666666667
+          ],
+          "p": 0.49955983320251107
+        },
+        "real": {
+          "repair": 0,
+          "regress": 0,
+          "n": 3,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        },
+        "geometry": {
+          "repair": 0,
+          "regress": 0,
+          "n": 64,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        }
+      },
+      "A-43": {
+        "hard": {
+          "repair": 6,
+          "regress": 7,
+          "n": 150,
+          "delta": -0.006666666666666667,
+          "ci": [
+            -0.05333333333333334,
+            0.04
+          ],
+          "p": 1.0
+        },
+        "replace_att": {
+          "repair": 0,
+          "regress": 1,
+          "n": 30,
+          "delta": -0.03333333333333333,
+          "ci": [
+            -0.1,
+            0.0
+          ],
+          "p": 1.0
+        },
+        "replace_obj": {
+          "repair": 2,
+          "regress": 0,
+          "n": 30,
+          "delta": 0.06666666666666667,
+          "ci": [
+            0.0,
+            0.16666666666666666
+          ],
+          "p": 0.5
+        },
+        "replace_rel": {
+          "repair": 1,
+          "regress": 2,
+          "n": 30,
+          "delta": -0.03333333333333333,
+          "ci": [
+            -0.13333333333333333,
+            0.06666666666666667
+          ],
+          "p": 1.0
+        },
+        "swap_att": {
+          "repair": 0,
+          "regress": 3,
+          "n": 30,
+          "delta": -0.1,
+          "ci": [
+            -0.23333333333333334,
+            0.0
+          ],
+          "p": 0.25
+        },
+        "swap_obj": {
+          "repair": 3,
+          "regress": 1,
+          "n": 30,
+          "delta": 0.06666666666666667,
+          "ci": [
+            -0.06666666666666667,
+            0.2
+          ],
+          "p": 0.625
+        },
+        "held": {
+          "repair": 12,
+          "regress": 12,
+          "n": 192,
+          "delta": 0.0,
+          "ci": [
+            -0.0437511405109489,
+            0.05325641025641023
+          ],
+          "p": 1.0
+        },
+        "action": {
+          "repair": 1,
+          "regress": 0,
+          "n": 96,
+          "delta": 0.010416666666666666,
+          "ci": [
+            0.0,
+            0.038461538461538464
+          ],
+          "p": 1.0
+        },
+        "space": {
+          "repair": 11,
+          "regress": 12,
+          "n": 96,
+          "delta": -0.010416666666666666,
+          "ci": [
+            -0.09322627910660541,
+            0.09333333333333334
+          ],
+          "p": 1.0
+        },
+        "real": {
+          "repair": 0,
+          "regress": 0,
+          "n": 3,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        },
+        "geometry": {
+          "repair": 0,
+          "regress": 0,
+          "n": 64,
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0
+        }
+      }
+    }
+  },
+  "source_counts": {
+    "train": 1024,
+    "held": 192,
+    "train_pairs": 313,
+    "held_pairs": 73,
+    "action_verbs": {
+      "is wearing": 292,
+      "is playing": 47,
+      "is holding": 65,
+      "is riding": 45,
+      "is carrying": 27,
+      "is catching": 12,
+      "is pulling": 4,
+      "is washing": 1,
+      "is pushing": 5,
+      "is walking": 1,
+      "is throwing": 6,
+      "is dragging": 1,
+      "is kicking": 3,
+      "is swinging": 1,
+      "is painting": 2
+    }
+  },
+  "primary_items": [
+    {
+      "id": "scpp/swap_obj/191",
+      "base": false,
+      "A": false,
+      "B": false
+    },
+    {
+      "id": "scpp/swap_obj/243",
+      "base": true,
+      "A": true,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/126",
+      "base": true,
+      "A": true,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/236",
+      "base": true,
+      "A": true,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/181",
+      "base": false,
+      "A": true,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/162",
+      "base": false,
+      "A": false,
+      "B": false
+    },
+    {
+      "id": "scpp/swap_obj/23",
+      "base": true,
+      "A": true,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/14",
+      "base": false,
+      "A": false,
+      "B": false
+    },
+    {
+      "id": "scpp/swap_obj/217",
+      "base": true,
+      "A": true,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/73",
+      "base": false,
+      "A": false,
+      "B": false
+    },
+    {
+      "id": "scpp/swap_obj/69",
+      "base": false,
+      "A": true,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/89",
+      "base": true,
+      "A": true,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/225",
+      "base": false,
+      "A": false,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/76",
+      "base": false,
+      "A": false,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/188",
+      "base": false,
+      "A": false,
+      "B": false
+    },
+    {
+      "id": "scpp/swap_obj/238",
+      "base": true,
+      "A": true,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/163",
+      "base": false,
+      "A": true,
+      "B": false
+    },
+    {
+      "id": "scpp/swap_obj/148",
+      "base": false,
+      "A": false,
+      "B": false
+    },
+    {
+      "id": "scpp/swap_obj/147",
+      "base": false,
+      "A": false,
+      "B": false
+    },
+    {
+      "id": "scpp/swap_obj/228",
+      "base": false,
+      "A": false,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/124",
+      "base": true,
+      "A": false,
+      "B": false
+    },
+    {
+      "id": "scpp/swap_obj/129",
+      "base": true,
+      "A": true,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/242",
+      "base": true,
+      "A": true,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/97",
+      "base": false,
+      "A": false,
+      "B": false
+    },
+    {
+      "id": "scpp/swap_obj/178",
+      "base": false,
+      "A": false,
+      "B": false
+    },
+    {
+      "id": "scpp/swap_obj/79",
+      "base": true,
+      "A": true,
+      "B": false
+    },
+    {
+      "id": "scpp/swap_obj/13",
+      "base": false,
+      "A": false,
+      "B": false
+    },
+    {
+      "id": "scpp/swap_obj/68",
+      "base": false,
+      "A": false,
+      "B": false
+    },
+    {
+      "id": "scpp/swap_obj/25",
+      "base": true,
+      "A": true,
+      "B": true
+    },
+    {
+      "id": "scpp/swap_obj/127",
+      "base": false,
+      "A": false,
+      "B": false
+    }
+  ],
+  "decision": {
+    "min_gain_3_vs_A_and_base": false,
+    "positive_ci_vs_A": false,
+    "retrieval_within_1pp": true
+  }
+}

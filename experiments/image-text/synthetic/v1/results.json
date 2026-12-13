@@ -1,0 +1,319 @@
+{
+  "seed": 20261209,
+  "random_negative_rejected": 44,
+  "evaluation_seconds": 1.1465601921081543,
+  "results": {
+    "chain_1": {
+      "n": 200,
+      "positive": 100,
+      "rounds_mean": 1.79,
+      "rounds_max": 3,
+      "search_visits_mean": 1.0,
+      "methods": {
+        "independent": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "1_round": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "2_round": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "4_round": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "converged": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "converged_search": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        }
+      }
+    },
+    "chain_2": {
+      "n": 200,
+      "positive": 100,
+      "rounds_mean": 2.5,
+      "rounds_max": 3,
+      "search_visits_mean": 1.0,
+      "methods": {
+        "independent": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "1_round": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "2_round": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "4_round": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "converged": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "converged_search": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        }
+      }
+    },
+    "chain_3": {
+      "n": 200,
+      "positive": 100,
+      "rounds_mean": 3.0,
+      "rounds_max": 4,
+      "search_visits_mean": 1.0,
+      "methods": {
+        "independent": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "1_round": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "2_round": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "4_round": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "converged": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "converged_search": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        }
+      }
+    },
+    "chain_4": {
+      "n": 200,
+      "positive": 100,
+      "rounds_mean": 3.5,
+      "rounds_max": 4,
+      "search_visits_mean": 1.0,
+      "methods": {
+        "independent": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "1_round": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "2_round": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "4_round": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "converged": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "converged_search": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        }
+      }
+    },
+    "chain_6": {
+      "n": 200,
+      "positive": 100,
+      "rounds_mean": 4.5,
+      "rounds_max": 5,
+      "search_visits_mean": 1.0,
+      "methods": {
+        "independent": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "1_round": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "2_round": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "4_round": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "converged": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "converged_search": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        }
+      }
+    },
+    "chain_8": {
+      "n": 200,
+      "positive": 100,
+      "rounds_mean": 5.5,
+      "rounds_max": 6,
+      "search_visits_mean": 1.0,
+      "methods": {
+        "independent": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "1_round": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "2_round": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "4_round": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "converged": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        },
+        "converged_search": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        }
+      }
+    },
+    "cycle": {
+      "n": 200,
+      "positive": 100,
+      "rounds_mean": 1.0,
+      "rounds_max": 1,
+      "search_visits_mean": 4.5,
+      "methods": {
+        "independent": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "1_round": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "2_round": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "4_round": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "converged": {
+          "correct": 100,
+          "TP": 100,
+          "TN": 0
+        },
+        "converged_search": {
+          "correct": 200,
+          "TP": 100,
+          "TN": 100
+        }
+      }
+    },
+    "random": {
+      "n": 400,
+      "positive": 200,
+      "rounds_mean": 1.7125,
+      "rounds_max": 4,
+      "search_visits_mean": 1.02,
+      "methods": {
+        "independent": {
+          "correct": 363,
+          "TP": 200,
+          "TN": 163
+        },
+        "1_round": {
+          "correct": 397,
+          "TP": 200,
+          "TN": 197
+        },
+        "2_round": {
+          "correct": 400,
+          "TP": 200,
+          "TN": 200
+        },
+        "4_round": {
+          "correct": 400,
+          "TP": 200,
+          "TN": 200
+        },
+        "converged": {
+          "correct": 400,
+          "TP": 200,
+          "TN": 200
+        },
+        "converged_search": {
+          "correct": 400,
+          "TP": 200,
+          "TN": 200
+        }
+      }
+    }
+  }
+}

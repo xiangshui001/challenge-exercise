@@ -1,0 +1,5 @@
+first,perturbation,trials,observed,avg,lo,hi,at_least_observed,different_routes
+S,shuffle_feedback,3000,124,123.023,120.0,126.0,0.3706667,70.28
+S,match_switch_count,3000,124,121.368,118.0,125.0,0.0996667,92.2646667
+O,shuffle_feedback,3000,124,123.6096667,121.0,126.0,0.5346667,71.943
+O,match_switch_count,3000,124,123.9803333,121.0,128.0,0.597,93.1253333

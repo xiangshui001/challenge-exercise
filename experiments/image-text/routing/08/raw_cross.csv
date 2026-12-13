@@ -1,0 +1,3 @@
+split,n,BB,BR,RB,RR,any_pure,only_mixed,keys
+dev,393,129,113,122,116,145,3,dev-109|dev-206|dev-301
+test,320,88,90,87,94,115,3,test-185|test-192|test-288
