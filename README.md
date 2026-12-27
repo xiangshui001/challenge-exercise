@@ -4,6 +4,17 @@
 
 **研究问题**：模型是否会系统性混淆“同义改写、方向性蕴含、冲突、视觉证据不足和义项歧义”？辞书中的义项与有类型的关系能否提供超过普通释义文本的独立帮助？
 
+### 按实验查找材料
+
+| 实验 | 入口 | 阅读提示 |
+| --- | --- | --- |
+| 实验五与图文结构绑定 | [完整索引](https://github.com/xiangshui001/challenge-exercise/tree/4d5f9fc151ca5b3f192038e813dc78ea198fbce1/experiments/image-text)、[课堂讲稿](https://github.com/xiangshui001/challenge-exercise/tree/4d5f9fc151ca5b3f192038e813dc78ea198fbce1/experiments/image-text/talk)、[复核脚本](https://github.com/xiangshui001/challenge-exercise/blob/4d5f9fc151ca5b3f192038e813dc78ea198fbce1/experiments/image-text/check.py) | 来自 [PR #12](https://github.com/xiangshui001/challenge-exercise/pull/12) 的固定版本，含独立测试与多轮路由对照 |
+| GPU 初步实验 | [V1 报告](https://github.com/xiangshui001/challenge-exercise/blob/93b87c294eb0dd32b45135a92720d4d0dd0d2b2c/results/gpu-v1-20261209/report.md) | [PR #11](https://github.com/xiangshui001/challenge-exercise/pull/11) 保留早期配置与诊断 |
+| M0 视觉证据 | [原图、错配图和无图对照](docs/m0-grounding/README.md) | [PR #8](https://github.com/xiangshui001/challenge-exercise/pull/8) 和 [PR #9](https://github.com/xiangshui001/challenge-exercise/pull/9) 另存语义诊断与敏感性分析 |
+| SigLIP 基线 | [PR #3](https://github.com/xiangshui001/challenge-exercise/pull/3) 和 [PR #5](https://github.com/xiangshui001/challenge-exercise/pull/5) | 旧验证集成绩与实验五独立测试分开读取 |
+
+下文记录 M0 阶段的研究目标与实验条件。
+
 **本阶段不训练新模型，不预设实验结果，不采集或生成新图片。** 先复用公开基准、现成模型和人工核验，得到能够复算的问题诊断报告。A/B 级论文是长期目标，不是本轮成果承诺。
 
 - **[M0任务与验收](docs/18_M0_TASKS.md)**：Astra/Codex 当前的执行入口，四阶段及停止条件
