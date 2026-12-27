@@ -1,0 +1,11 @@
+subset,n,at_most_off,strict_count,union_with_four
+all,320,0,122,128
+all,320,1,153,153
+all,320,2,167,167
+all,320,3,168,168
+all,320,4,168,168
+in_pool_but_unreachable,97,0,0,0
+in_pool_but_unreachable,97,1,25,25
+in_pool_but_unreachable,97,2,39,39
+in_pool_but_unreachable,97,3,40,40
+in_pool_but_unreachable,97,4,40,40

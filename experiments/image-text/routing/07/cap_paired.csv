@@ -1,0 +1,4 @@
+group,policy,reference_name,fix,harm,net,score,reference,p_paired,delta_pp,low,high
+both80,net,risk,1,2,-1,114,115,1.0,-0.3125,-1.5625,0.625
+second160,post,pre,1,0,1,123,122,1.0,0.3125,0.0,0.9375
+second128,post,pre,3,0,3,124,121,0.25,0.9375,0.0,2.1875

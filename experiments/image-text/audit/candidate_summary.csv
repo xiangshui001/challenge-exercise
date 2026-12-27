@@ -1,0 +1,4 @@
+split,distinct,locally_competing,both_shrink_by_intersection,two_ambiguous_one_joint,shared_subject_examples
+train,913,35,0,3,1
+val,75,1,0,0,1
+test,580,29,0,0,0

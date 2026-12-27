@@ -1,0 +1,21 @@
+{
+  "seed": 2109,
+  "batch": 24,
+  "match_steps": 450,
+  "bind_steps": 900,
+  "read_steps": 700,
+  "thinking_steps": 1000,
+  "evaluation_interval": 100,
+  "minimum_steps": 350,
+  "patience": 4,
+  "learning_rate": 0.0003,
+  "gates": {
+    "match_top1": 0.50,
+    "bind_query_accuracy": 0.55,
+    "read_net_gain": 0.02,
+    "revise_repair_rate": 0.20,
+    "revise_min_errors": 12,
+    "join_query_accuracy": 0.35,
+    "join_min_queries": 12
+  }
+}

@@ -1,0 +1,571 @@
+{
+  "independent_oracle_verified": 1800,
+  "train": {
+    "examples": 40000,
+    "dimension": 32,
+    "sigma": 0.12,
+    "threshold": 0.4654593197813271,
+    "loss": 0.02309657633304596
+  },
+  "test": {
+    "0.06": {
+      "chain_1": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 199,
+          "1_round_TP": 100,
+          "1_round_TN": 99,
+          "converged": 199,
+          "converged_TP": 100,
+          "converged_TN": 99,
+          "converged_search": 199,
+          "converged_search_TP": 100,
+          "converged_search_TN": 99
+        },
+        "local": {
+          "TP": 1528,
+          "TN": 2576,
+          "FP": 8,
+          "FN": 0
+        }
+      },
+      "chain_2": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 100,
+          "1_round_TP": 100,
+          "1_round_TN": 0,
+          "converged": 199,
+          "converged_TP": 100,
+          "converged_TN": 99,
+          "converged_search": 199,
+          "converged_search_TP": 100,
+          "converged_search_TN": 99
+        },
+        "local": {
+          "TP": 4296,
+          "TN": 13580,
+          "FP": 44,
+          "FN": 0
+        }
+      },
+      "chain_3": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 100,
+          "1_round_TP": 100,
+          "1_round_TN": 0,
+          "converged": 199,
+          "converged_TP": 100,
+          "converged_TN": 99,
+          "converged_search": 199,
+          "converged_search_TP": 100,
+          "converged_search_TN": 99
+        },
+        "local": {
+          "TP": 8232,
+          "TN": 41760,
+          "FP": 136,
+          "FN": 0
+        }
+      },
+      "chain_4": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 100,
+          "1_round_TP": 100,
+          "1_round_TN": 0,
+          "converged": 198,
+          "converged_TP": 100,
+          "converged_TN": 98,
+          "converged_search": 198,
+          "converged_search_TP": 100,
+          "converged_search_TN": 98
+        },
+        "local": {
+          "TP": 12144,
+          "TN": 81973,
+          "FP": 243,
+          "FN": 0
+        }
+      },
+      "chain_6": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 100,
+          "1_round_TP": 100,
+          "1_round_TN": 0,
+          "converged": 200,
+          "converged_TP": 100,
+          "converged_TN": 100,
+          "converged_search": 200,
+          "converged_search_TP": 100,
+          "converged_search_TN": 100
+        },
+        "local": {
+          "TP": 22592,
+          "TN": 237786,
+          "FP": 766,
+          "FN": 0
+        }
+      },
+      "chain_8": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 100,
+          "1_round_TP": 100,
+          "1_round_TN": 0,
+          "converged": 197,
+          "converged_TP": 100,
+          "converged_TN": 97,
+          "converged_search": 197,
+          "converged_search_TP": 100,
+          "converged_search_TN": 97
+        },
+        "local": {
+          "TP": 37488,
+          "TN": 542997,
+          "FP": 1667,
+          "FN": 0
+        }
+      },
+      "cycle": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 100,
+          "1_round_TP": 100,
+          "1_round_TN": 0,
+          "converged": 100,
+          "converged_TP": 100,
+          "converged_TN": 0,
+          "converged_search": 194,
+          "converged_search_TP": 100,
+          "converged_search_TN": 94
+        },
+        "local": {
+          "TP": 7200,
+          "TN": 35832,
+          "FP": 168,
+          "FN": 0
+        }
+      },
+      "random": {
+        "n": 400,
+        "methods": {
+          "independent": 363,
+          "independent_TP": 200,
+          "independent_TN": 163,
+          "1_round": 397,
+          "1_round_TP": 200,
+          "1_round_TN": 197,
+          "converged": 400,
+          "converged_TP": 200,
+          "converged_TN": 200,
+          "converged_search": 400,
+          "converged_search_TP": 200,
+          "converged_search_TN": 200
+        },
+        "local": {
+          "TP": 3030,
+          "TN": 19272,
+          "FP": 50,
+          "FN": 0
+        }
+      }
+    },
+    "0.12": {
+      "chain_1": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 200,
+          "1_round_TP": 100,
+          "1_round_TN": 100,
+          "converged": 200,
+          "converged_TP": 100,
+          "converged_TN": 100,
+          "converged_search": 200,
+          "converged_search_TP": 100,
+          "converged_search_TN": 100
+        },
+        "local": {
+          "TP": 1528,
+          "TN": 2579,
+          "FP": 5,
+          "FN": 0
+        }
+      },
+      "chain_2": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 100,
+          "1_round_TP": 100,
+          "1_round_TN": 0,
+          "converged": 199,
+          "converged_TP": 100,
+          "converged_TN": 99,
+          "converged_search": 199,
+          "converged_search_TP": 100,
+          "converged_search_TN": 99
+        },
+        "local": {
+          "TP": 4296,
+          "TN": 13582,
+          "FP": 42,
+          "FN": 0
+        }
+      },
+      "chain_3": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 100,
+          "1_round_TP": 100,
+          "1_round_TN": 0,
+          "converged": 200,
+          "converged_TP": 100,
+          "converged_TN": 100,
+          "converged_search": 200,
+          "converged_search_TP": 100,
+          "converged_search_TN": 100
+        },
+        "local": {
+          "TP": 8232,
+          "TN": 41757,
+          "FP": 139,
+          "FN": 0
+        }
+      },
+      "chain_4": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 100,
+          "1_round_TP": 100,
+          "1_round_TN": 0,
+          "converged": 200,
+          "converged_TP": 100,
+          "converged_TN": 100,
+          "converged_search": 200,
+          "converged_search_TP": 100,
+          "converged_search_TN": 100
+        },
+        "local": {
+          "TP": 12144,
+          "TN": 81962,
+          "FP": 254,
+          "FN": 0
+        }
+      },
+      "chain_6": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 100,
+          "1_round_TP": 100,
+          "1_round_TN": 0,
+          "converged": 200,
+          "converged_TP": 100,
+          "converged_TN": 100,
+          "converged_search": 200,
+          "converged_search_TP": 100,
+          "converged_search_TN": 100
+        },
+        "local": {
+          "TP": 22592,
+          "TN": 237851,
+          "FP": 701,
+          "FN": 0
+        }
+      },
+      "chain_8": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 100,
+          "1_round_TP": 100,
+          "1_round_TN": 0,
+          "converged": 198,
+          "converged_TP": 100,
+          "converged_TN": 98,
+          "converged_search": 198,
+          "converged_search_TP": 100,
+          "converged_search_TN": 98
+        },
+        "local": {
+          "TP": 37488,
+          "TN": 542866,
+          "FP": 1798,
+          "FN": 0
+        }
+      },
+      "cycle": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 100,
+          "1_round_TP": 100,
+          "1_round_TN": 0,
+          "converged": 100,
+          "converged_TP": 100,
+          "converged_TN": 0,
+          "converged_search": 192,
+          "converged_search_TP": 100,
+          "converged_search_TN": 92
+        },
+        "local": {
+          "TP": 7200,
+          "TN": 35838,
+          "FP": 162,
+          "FN": 0
+        }
+      },
+      "random": {
+        "n": 400,
+        "methods": {
+          "independent": 363,
+          "independent_TP": 200,
+          "independent_TN": 163,
+          "1_round": 397,
+          "1_round_TP": 200,
+          "1_round_TN": 197,
+          "converged": 400,
+          "converged_TP": 200,
+          "converged_TN": 200,
+          "converged_search": 400,
+          "converged_search_TP": 200,
+          "converged_search_TN": 200
+        },
+        "local": {
+          "TP": 3030,
+          "TN": 19273,
+          "FP": 49,
+          "FN": 0
+        }
+      }
+    },
+    "0.2": {
+      "chain_1": {
+        "n": 200,
+        "methods": {
+          "independent": 96,
+          "independent_TP": 91,
+          "independent_TN": 5,
+          "1_round": 189,
+          "1_round_TP": 89,
+          "1_round_TN": 100,
+          "converged": 189,
+          "converged_TP": 89,
+          "converged_TN": 100,
+          "converged_search": 189,
+          "converged_search_TP": 89,
+          "converged_search_TN": 100
+        },
+        "local": {
+          "TP": 1506,
+          "TN": 2576,
+          "FP": 8,
+          "FN": 22
+        }
+      },
+      "chain_2": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 90,
+          "independent_TN": 10,
+          "1_round": 83,
+          "1_round_TP": 67,
+          "1_round_TN": 16,
+          "converged": 166,
+          "converged_TP": 67,
+          "converged_TN": 99,
+          "converged_search": 166,
+          "converged_search_TP": 67,
+          "converged_search_TN": 99
+        },
+        "local": {
+          "TP": 4197,
+          "TN": 13590,
+          "FP": 34,
+          "FN": 99
+        }
+      },
+      "chain_3": {
+        "n": 200,
+        "methods": {
+          "independent": 93,
+          "independent_TP": 88,
+          "independent_TN": 5,
+          "1_round": 102,
+          "1_round_TP": 75,
+          "1_round_TN": 27,
+          "converged": 171,
+          "converged_TP": 71,
+          "converged_TN": 100,
+          "converged_search": 171,
+          "converged_search_TP": 71,
+          "converged_search_TN": 100
+        },
+        "local": {
+          "TP": 8044,
+          "TN": 41758,
+          "FP": 138,
+          "FN": 188
+        }
+      },
+      "chain_4": {
+        "n": 200,
+        "methods": {
+          "independent": 96,
+          "independent_TP": 89,
+          "independent_TN": 7,
+          "1_round": 101,
+          "1_round_TP": 72,
+          "1_round_TN": 29,
+          "converged": 161,
+          "converged_TP": 61,
+          "converged_TN": 100,
+          "converged_search": 161,
+          "converged_search_TP": 61,
+          "converged_search_TN": 100
+        },
+        "local": {
+          "TP": 11861,
+          "TN": 81970,
+          "FP": 246,
+          "FN": 283
+        }
+      },
+      "chain_6": {
+        "n": 200,
+        "methods": {
+          "independent": 99,
+          "independent_TP": 89,
+          "independent_TN": 10,
+          "1_round": 104,
+          "1_round_TP": 72,
+          "1_round_TN": 32,
+          "converged": 150,
+          "converged_TP": 50,
+          "converged_TN": 100,
+          "converged_search": 150,
+          "converged_search_TP": 50,
+          "converged_search_TN": 100
+        },
+        "local": {
+          "TP": 22038,
+          "TN": 237851,
+          "FP": 701,
+          "FN": 554
+        }
+      },
+      "chain_8": {
+        "n": 200,
+        "methods": {
+          "independent": 95,
+          "independent_TP": 90,
+          "independent_TN": 5,
+          "1_round": 87,
+          "1_round_TP": 66,
+          "1_round_TN": 21,
+          "converged": 137,
+          "converged_TP": 37,
+          "converged_TN": 100,
+          "converged_search": 137,
+          "converged_search_TP": 37,
+          "converged_search_TN": 100
+        },
+        "local": {
+          "TP": 36530,
+          "TN": 542951,
+          "FP": 1713,
+          "FN": 958
+        }
+      },
+      "cycle": {
+        "n": 200,
+        "methods": {
+          "independent": 100,
+          "independent_TP": 100,
+          "independent_TN": 0,
+          "1_round": 100,
+          "1_round_TP": 100,
+          "1_round_TN": 0,
+          "converged": 121,
+          "converged_TP": 96,
+          "converged_TN": 25,
+          "converged_search": 190,
+          "converged_search_TP": 96,
+          "converged_search_TN": 94
+        },
+        "local": {
+          "TP": 7020,
+          "TN": 35880,
+          "FP": 120,
+          "FN": 180
+        }
+      },
+      "random": {
+        "n": 400,
+        "methods": {
+          "independent": 347,
+          "independent_TP": 181,
+          "independent_TN": 166,
+          "1_round": 374,
+          "1_round_TP": 177,
+          "1_round_TN": 197,
+          "converged": 377,
+          "converged_TP": 177,
+          "converged_TN": 200,
+          "converged_search": 377,
+          "converged_search_TP": 177,
+          "converged_search_TN": 200
+        },
+        "local": {
+          "TP": 2953,
+          "TN": 19268,
+          "FP": 54,
+          "FN": 77
+        }
+      }
+    }
+  },
+  "seconds": 17.381473779678345
+}

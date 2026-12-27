@@ -1,0 +1,8 @@
+name,one_possible,one_unique,chosen_correct,only_S_hit,only_O_hit,unique_selected_at_160,unique_hit_at_160
+before,73,71,33,5,28,40,19
+after,73,71,44,18,26,40,23
+opposite,73,71,27,15,12,40,17
+rescue,73,71,43,12,31,40,25
+gain,73,71,40,21,19,40,20
+always_S,73,71,33,33,0,40,19
+always_O,73,71,38,0,38,40,21

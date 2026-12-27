@@ -1,0 +1,4 @@
+group,missing,only_S,only_O,either,need_both,no_recovery,full_correct
+all,205,33,38,2,37,95,23
+agree,103,18,18,0,22,45,11
+different,102,15,20,2,15,50,12

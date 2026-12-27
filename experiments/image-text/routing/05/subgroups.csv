@@ -1,0 +1,7 @@
+group,n,verify,base,full,trigger,relation
+agree,170,67,69,76,77,78
+disagree,150,33,41,46,43,42
+neither,205,0,16,23,20,23
+solvable,115,100,94,99,100,97
+reopen,232,56,65,76,76,72
+stop,88,44,45,46,44,48

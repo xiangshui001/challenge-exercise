@@ -1,0 +1,7 @@
+method,group,n,independent,joint,fix,harm,disagree,disagree_fix,cycle,cycle_fix,legal,legal_fix,disagree_matching_class
+BIND,primary,51,5,14,9,0,35,8,5,1,11,0,1
+BIND,extra,48,2,6,4,0,36,4,0,0,12,0,0
+BIND,all,99,7,20,13,0,71,12,5,1,23,0,1
+READ,primary,51,2,6,4,0,36,3,4,1,11,0,2
+READ,extra,48,2,7,5,0,37,5,0,0,11,0,0
+READ,all,99,4,13,9,0,73,8,4,1,22,0,2

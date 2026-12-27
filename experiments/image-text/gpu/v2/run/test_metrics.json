@@ -1,0 +1,226 @@
+{
+  "match": {
+    "crop": {
+      "top1": {
+        "correct": 907,
+        "total": 6292,
+        "accuracy": 0.14415130324221234
+      },
+      "top5": {
+        "correct": 2269,
+        "total": 6292,
+        "accuracy": 0.3606166560712015
+      }
+    },
+    "roi": {
+      "top1": {
+        "correct": 520,
+        "total": 6292,
+        "accuracy": 0.08264462809917356
+      },
+      "top5": {
+        "correct": 1846,
+        "total": 6292,
+        "accuracy": 0.29338842975206614
+      }
+    },
+    "adapted": {
+      "top1": {
+        "correct": 2297,
+        "total": 6292,
+        "accuracy": 0.3650667514303878
+      },
+      "top5": {
+        "correct": 4114,
+        "total": 6292,
+        "accuracy": 0.6538461538461539
+      }
+    }
+  },
+  "models": {
+    "BIND": {
+      "single": {
+        "primary": {
+          "correct": 88,
+          "total": 320,
+          "accuracy": 0.275
+        },
+        "exact_original": {
+          "correct": 85,
+          "total": 320,
+          "accuracy": 0.265625
+        },
+        "annotated_ambiguous": {
+          "correct": 5,
+          "total": 28,
+          "accuracy": 0.17857142857142858
+        },
+        "duplicate_class": {
+          "correct": 18,
+          "total": 128,
+          "accuracy": 0.140625
+        },
+        "unique_lexical": {
+          "correct": 70,
+          "total": 192,
+          "accuracy": 0.3645833333333333
+        },
+        "held": {
+          "correct": 0,
+          "total": 0,
+          "accuracy": null
+        },
+        "action": {
+          "correct": 38,
+          "total": 96,
+          "accuracy": 0.3958333333333333
+        },
+        "predicted_identity_collision": 0,
+        "isolated_join_disagreement": 0
+      },
+      "chain": {
+        "primary": {
+          "correct": 14,
+          "total": 51,
+          "accuracy": 0.27450980392156865
+        },
+        "exact_original": {
+          "correct": 13,
+          "total": 51,
+          "accuracy": 0.2549019607843137
+        },
+        "annotated_ambiguous": {
+          "correct": 2,
+          "total": 5,
+          "accuracy": 0.4
+        },
+        "duplicate_class": {
+          "correct": 5,
+          "total": 19,
+          "accuracy": 0.2631578947368421
+        },
+        "unique_lexical": {
+          "correct": 9,
+          "total": 32,
+          "accuracy": 0.28125
+        },
+        "held": {
+          "correct": 9,
+          "total": 56,
+          "accuracy": 0.16071428571428573
+        },
+        "action": {
+          "correct": 3,
+          "total": 9,
+          "accuracy": 0.3333333333333333
+        },
+        "predicted_identity_collision": 0,
+        "isolated_join_disagreement": 35
+      }
+    },
+    "READ": {
+      "single": {
+        "primary": {
+          "correct": 94,
+          "total": 320,
+          "accuracy": 0.29375
+        },
+        "exact_original": {
+          "correct": 90,
+          "total": 320,
+          "accuracy": 0.28125
+        },
+        "annotated_ambiguous": {
+          "correct": 6,
+          "total": 28,
+          "accuracy": 0.21428571428571427
+        },
+        "duplicate_class": {
+          "correct": 24,
+          "total": 128,
+          "accuracy": 0.1875
+        },
+        "unique_lexical": {
+          "correct": 70,
+          "total": 192,
+          "accuracy": 0.3645833333333333
+        },
+        "held": {
+          "correct": 0,
+          "total": 0,
+          "accuracy": null
+        },
+        "action": {
+          "correct": 39,
+          "total": 96,
+          "accuracy": 0.40625
+        },
+        "predicted_identity_collision": 0,
+        "isolated_join_disagreement": 0
+      },
+      "chain": {
+        "primary": {
+          "correct": 6,
+          "total": 51,
+          "accuracy": 0.11764705882352941
+        },
+        "exact_original": {
+          "correct": 6,
+          "total": 51,
+          "accuracy": 0.11764705882352941
+        },
+        "annotated_ambiguous": {
+          "correct": 0,
+          "total": 5,
+          "accuracy": 0.0
+        },
+        "duplicate_class": {
+          "correct": 2,
+          "total": 19,
+          "accuracy": 0.10526315789473684
+        },
+        "unique_lexical": {
+          "correct": 4,
+          "total": 32,
+          "accuracy": 0.125
+        },
+        "held": {
+          "correct": 8,
+          "total": 56,
+          "accuracy": 0.14285714285714285
+        },
+        "action": {
+          "correct": 1,
+          "total": 9,
+          "accuracy": 0.1111111111111111
+        },
+        "predicted_identity_collision": 0,
+        "isolated_join_disagreement": 36
+      }
+    }
+  },
+  "revision_names": [
+    "BIND",
+    "READ"
+  ],
+  "single_revision": {
+    "repaired": 27,
+    "regressed": 21,
+    "errors_before": 232,
+    "repair_rate": 0.11637931034482758,
+    "net_gain": 0.01875
+  },
+  "chain_revision": {
+    "repaired": 6,
+    "regressed": 13,
+    "errors_before": 79,
+    "repair_rate": 0.0759493670886076,
+    "net_gain": -0.0707070707070707
+  },
+  "seconds": 1.5544874668121338,
+  "allocated": 168110592,
+  "reserved": 207618048,
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "torch": "2.8.0+cu126",
+  "cuda": "12.6"
+}

@@ -1,0 +1,3 @@
+variant,pure,all_paths,only_mixed,keys,newly_reachable,lost
+original,144,144,0,,0,0
+cancel_joint,144,148,4,test-192|test-197|test-235|test-296,4,0

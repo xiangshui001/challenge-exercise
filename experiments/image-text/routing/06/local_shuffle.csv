@@ -1,0 +1,6 @@
+metric,observed,permutation_mean,lo,hi
+auc,0.83724,0.71636,0.68178,0.75029
+missing160,136.0,123.9355,118.0,129.0
+direction71,44.0,36.1885,29.0,44.0
+new_coverage,23.0,24.103,18.0,31.0
+correct,109.0,106.359,103.0,110.0

@@ -1,0 +1,5 @@
+model,split,n,joined_total,conflicts,name_only_both,both_match,one_matches,neither_matches,both_local_valid,single_middle,same_pair,joined_success_on_conflicts
+BIND,main,51,14,35,1,0,24,11,0,31,7,8
+BIND,all,99,20,71,1,0,36,35,0,62,19,12
+READ,main,51,6,36,2,1,25,10,0,34,7,3
+READ,all,99,13,73,2,1,41,31,0,66,17,8

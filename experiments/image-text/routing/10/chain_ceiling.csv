@@ -1,0 +1,7 @@
+group,n,first,possible_edges,possible_direct,possible_joined,either
+all,99,S,85,30,34,34
+disjoint,48,S,45,17,20,20
+overlap,51,S,40,13,14,14
+all,99,O,81,26,36,36
+disjoint,48,O,42,14,20,20
+overlap,51,O,39,12,16,16

@@ -1,0 +1,13 @@
+group,model,n,positive,auc,ap,top_half
+all,low_margin,320,205,0.70946,0.77097,121
+all,disagreement,320,205,0.55027,0.70669,108
+all,before,320,205,0.75966,0.824,134
+all,after,320,205,0.83724,0.89322,136
+agree,low_margin,170,103,0.72432,0.74482,65
+agree,disagreement,170,103,0.5,0.63487,53
+agree,before,170,103,0.76583,0.81634,67
+agree,after,170,103,0.85162,0.8845,73
+different,low_margin,150,102,0.69587,0.81357,62
+different,disagreement,150,102,0.54902,0.74759,53
+different,before,150,102,0.74571,0.82855,63
+different,after,150,102,0.82496,0.90829,62
