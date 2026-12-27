@@ -1,0 +1,416 @@
+{
+  "A": {
+    "role_swap": {
+      "correct": 114,
+      "total": 286,
+      "accuracy": 0.3986013986013986
+    },
+    "strict_2x2": {
+      "contradictory_same_names": {
+        "correct": 0,
+        "total": 0,
+        "accuracy": null
+      },
+      "entity_mismatch": {
+        "correct": 102,
+        "total": 139,
+        "accuracy": 0.7338129496402878
+      }
+    }
+  },
+  "B": {
+    "color": {
+      "correct": 707,
+      "total": 1646,
+      "accuracy": 0.42952612393681655
+    },
+    "entity": {
+      "correct": 290,
+      "total": 742,
+      "accuracy": 0.3908355795148248
+    },
+    "binding_roles": {
+      "correct": 130,
+      "total": 742,
+      "accuracy": 0.1752021563342318
+    },
+    "binding_strict": {
+      "correct": 8,
+      "total": 320,
+      "accuracy": 0.025
+    },
+    "entity_correct_structure_wrong": 49,
+    "complex": {
+      "correct": 0,
+      "total": 51,
+      "accuracy": 0.0
+    },
+    "link": {
+      "correct": 15,
+      "total": 51,
+      "accuracy": 0.29411764705882354
+    },
+    "held_combination": {
+      "correct": 0,
+      "total": 8,
+      "accuracy": 0.0
+    },
+    "same_class": {
+      "correct": 1,
+      "total": 128,
+      "accuracy": 0.0078125
+    },
+    "action": {
+      "correct": 2,
+      "total": 96,
+      "accuracy": 0.020833333333333332
+    },
+    "spatial": {
+      "correct": 6,
+      "total": 224,
+      "accuracy": 0.026785714285714284
+    },
+    "role_swap": {
+      "correct": 195,
+      "total": 286,
+      "accuracy": 0.6818181818181818
+    },
+    "held_combination_all": {
+      "correct": 0,
+      "total": 56,
+      "accuracy": 0.0
+    },
+    "binding_flips_vs_B": {
+      "regressed": 0,
+      "corrected": 0
+    },
+    "strict_2x2": {
+      "contradictory_same_names": {
+        "correct": 0,
+        "total": 0,
+        "accuracy": null
+      },
+      "entity_mismatch": {
+        "correct": 89,
+        "total": 139,
+        "accuracy": 0.6402877697841727
+      }
+    }
+  },
+  "C1": {
+    "color": {
+      "correct": 707,
+      "total": 1646,
+      "accuracy": 0.42952612393681655
+    },
+    "entity": {
+      "correct": 290,
+      "total": 742,
+      "accuracy": 0.3908355795148248
+    },
+    "binding_roles": {
+      "correct": 130,
+      "total": 742,
+      "accuracy": 0.1752021563342318
+    },
+    "binding_strict": {
+      "correct": 8,
+      "total": 320,
+      "accuracy": 0.025
+    },
+    "entity_correct_structure_wrong": 49,
+    "complex": {
+      "correct": 0,
+      "total": 51,
+      "accuracy": 0.0
+    },
+    "link": {
+      "correct": 15,
+      "total": 51,
+      "accuracy": 0.29411764705882354
+    },
+    "held_combination": {
+      "correct": 0,
+      "total": 8,
+      "accuracy": 0.0
+    },
+    "same_class": {
+      "correct": 1,
+      "total": 128,
+      "accuracy": 0.0078125
+    },
+    "action": {
+      "correct": 2,
+      "total": 96,
+      "accuracy": 0.020833333333333332
+    },
+    "spatial": {
+      "correct": 6,
+      "total": 224,
+      "accuracy": 0.026785714285714284
+    },
+    "role_swap": {
+      "correct": 195,
+      "total": 286,
+      "accuracy": 0.6818181818181818
+    },
+    "held_combination_all": {
+      "correct": 0,
+      "total": 56,
+      "accuracy": 0.0
+    },
+    "binding_flips_vs_B": {
+      "regressed": 0,
+      "corrected": 0
+    },
+    "strict_2x2": {
+      "contradictory_same_names": {
+        "correct": 0,
+        "total": 0,
+        "accuracy": null
+      },
+      "entity_mismatch": {
+        "correct": 89,
+        "total": 139,
+        "accuracy": 0.6402877697841727
+      }
+    }
+  },
+  "C2": {
+    "color": {
+      "correct": 707,
+      "total": 1646,
+      "accuracy": 0.42952612393681655
+    },
+    "entity": {
+      "correct": 290,
+      "total": 742,
+      "accuracy": 0.3908355795148248
+    },
+    "binding_roles": {
+      "correct": 131,
+      "total": 742,
+      "accuracy": 0.1765498652291105
+    },
+    "binding_strict": {
+      "correct": 8,
+      "total": 320,
+      "accuracy": 0.025
+    },
+    "entity_correct_structure_wrong": 49,
+    "complex": {
+      "correct": 0,
+      "total": 51,
+      "accuracy": 0.0
+    },
+    "link": {
+      "correct": 15,
+      "total": 51,
+      "accuracy": 0.29411764705882354
+    },
+    "held_combination": {
+      "correct": 0,
+      "total": 8,
+      "accuracy": 0.0
+    },
+    "same_class": {
+      "correct": 0,
+      "total": 128,
+      "accuracy": 0.0
+    },
+    "action": {
+      "correct": 3,
+      "total": 96,
+      "accuracy": 0.03125
+    },
+    "spatial": {
+      "correct": 5,
+      "total": 224,
+      "accuracy": 0.022321428571428572
+    },
+    "role_swap": {
+      "correct": 196,
+      "total": 286,
+      "accuracy": 0.6853146853146853
+    },
+    "held_combination_all": {
+      "correct": 0,
+      "total": 56,
+      "accuracy": 0.0
+    },
+    "binding_flips_vs_B": {
+      "regressed": 1,
+      "corrected": 1
+    },
+    "strict_2x2": {
+      "contradictory_same_names": {
+        "correct": 0,
+        "total": 0,
+        "accuracy": null
+      },
+      "entity_mismatch": {
+        "correct": 87,
+        "total": 139,
+        "accuracy": 0.6258992805755396
+      }
+    }
+  },
+  "C4": {
+    "color": {
+      "correct": 707,
+      "total": 1646,
+      "accuracy": 0.42952612393681655
+    },
+    "entity": {
+      "correct": 290,
+      "total": 742,
+      "accuracy": 0.3908355795148248
+    },
+    "binding_roles": {
+      "correct": 133,
+      "total": 742,
+      "accuracy": 0.1792452830188679
+    },
+    "binding_strict": {
+      "correct": 9,
+      "total": 320,
+      "accuracy": 0.028125
+    },
+    "entity_correct_structure_wrong": 48,
+    "complex": {
+      "correct": 0,
+      "total": 51,
+      "accuracy": 0.0
+    },
+    "link": {
+      "correct": 15,
+      "total": 51,
+      "accuracy": 0.29411764705882354
+    },
+    "held_combination": {
+      "correct": 0,
+      "total": 8,
+      "accuracy": 0.0
+    },
+    "same_class": {
+      "correct": 0,
+      "total": 128,
+      "accuracy": 0.0
+    },
+    "action": {
+      "correct": 3,
+      "total": 96,
+      "accuracy": 0.03125
+    },
+    "spatial": {
+      "correct": 6,
+      "total": 224,
+      "accuracy": 0.026785714285714284
+    },
+    "role_swap": {
+      "correct": 195,
+      "total": 286,
+      "accuracy": 0.6818181818181818
+    },
+    "held_combination_all": {
+      "correct": 0,
+      "total": 56,
+      "accuracy": 0.0
+    },
+    "binding_flips_vs_B": {
+      "regressed": 1,
+      "corrected": 2
+    },
+    "strict_2x2": {
+      "contradictory_same_names": {
+        "correct": 0,
+        "total": 0,
+        "accuracy": null
+      },
+      "entity_mismatch": {
+        "correct": 85,
+        "total": 139,
+        "accuracy": 0.6115107913669064
+      }
+    }
+  },
+  "C8": {
+    "color": {
+      "correct": 707,
+      "total": 1646,
+      "accuracy": 0.42952612393681655
+    },
+    "entity": {
+      "correct": 290,
+      "total": 742,
+      "accuracy": 0.3908355795148248
+    },
+    "binding_roles": {
+      "correct": 125,
+      "total": 742,
+      "accuracy": 0.16846361185983827
+    },
+    "binding_strict": {
+      "correct": 9,
+      "total": 320,
+      "accuracy": 0.028125
+    },
+    "entity_correct_structure_wrong": 48,
+    "complex": {
+      "correct": 0,
+      "total": 51,
+      "accuracy": 0.0
+    },
+    "link": {
+      "correct": 16,
+      "total": 51,
+      "accuracy": 0.3137254901960784
+    },
+    "held_combination": {
+      "correct": 0,
+      "total": 8,
+      "accuracy": 0.0
+    },
+    "same_class": {
+      "correct": 0,
+      "total": 128,
+      "accuracy": 0.0
+    },
+    "action": {
+      "correct": 3,
+      "total": 96,
+      "accuracy": 0.03125
+    },
+    "spatial": {
+      "correct": 6,
+      "total": 224,
+      "accuracy": 0.026785714285714284
+    },
+    "role_swap": {
+      "correct": 197,
+      "total": 286,
+      "accuracy": 0.6888111888111889
+    },
+    "held_combination_all": {
+      "correct": 0,
+      "total": 56,
+      "accuracy": 0.0
+    },
+    "binding_flips_vs_B": {
+      "regressed": 1,
+      "corrected": 2
+    },
+    "strict_2x2": {
+      "contradictory_same_names": {
+        "correct": 0,
+        "total": 0,
+        "accuracy": null
+      },
+      "entity_mismatch": {
+        "correct": 89,
+        "total": 139,
+        "accuracy": 0.6402877697841727
+      }
+    }
+  }
+}

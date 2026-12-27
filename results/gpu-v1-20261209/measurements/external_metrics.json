@@ -1,0 +1,128 @@
+{
+  "whatsup": {
+    "A": {
+      "image": {
+        "correct": 119,
+        "total": 412,
+        "accuracy": 0.28883495145631066
+      },
+      "strict_2x2": {
+        "correct": 1,
+        "total": 206,
+        "accuracy": 0.0048543689320388345
+      },
+      "four_image_set": {
+        "correct": 0,
+        "total": 103,
+        "accuracy": 0.0
+      }
+    },
+    "B": {
+      "image": {
+        "correct": 100,
+        "total": 412,
+        "accuracy": 0.24271844660194175
+      },
+      "strict_2x2": {
+        "correct": 3,
+        "total": 206,
+        "accuracy": 0.014563106796116505
+      },
+      "four_image_set": {
+        "correct": 0,
+        "total": 103,
+        "accuracy": 0.0
+      }
+    },
+    "C1": {
+      "image": {
+        "correct": 100,
+        "total": 412,
+        "accuracy": 0.24271844660194175
+      },
+      "strict_2x2": {
+        "correct": 3,
+        "total": 206,
+        "accuracy": 0.014563106796116505
+      },
+      "four_image_set": {
+        "correct": 0,
+        "total": 103,
+        "accuracy": 0.0
+      }
+    },
+    "C2": {
+      "image": {
+        "correct": 105,
+        "total": 412,
+        "accuracy": 0.25485436893203883
+      },
+      "strict_2x2": {
+        "correct": 4,
+        "total": 206,
+        "accuracy": 0.019417475728155338
+      },
+      "four_image_set": {
+        "correct": 0,
+        "total": 103,
+        "accuracy": 0.0
+      }
+    },
+    "C4": {
+      "image": {
+        "correct": 107,
+        "total": 412,
+        "accuracy": 0.25970873786407767
+      },
+      "strict_2x2": {
+        "correct": 1,
+        "total": 206,
+        "accuracy": 0.0048543689320388345
+      },
+      "four_image_set": {
+        "correct": 0,
+        "total": 103,
+        "accuracy": 0.0
+      }
+    },
+    "C8": {
+      "image": {
+        "correct": 101,
+        "total": 412,
+        "accuracy": 0.24514563106796117
+      },
+      "strict_2x2": {
+        "correct": 2,
+        "total": 206,
+        "accuracy": 0.009708737864077669
+      },
+      "four_image_set": {
+        "correct": 0,
+        "total": 103,
+        "accuracy": 0.0
+      }
+    }
+  },
+  "sugarcrepe_pp": {
+    "A_original": {
+      "correct": 92,
+      "total": 133,
+      "accuracy": 0.6917293233082706
+    },
+    "A_both": {
+      "correct": 73,
+      "total": 133,
+      "accuracy": 0.5488721804511278
+    },
+    "A_color_subset": {
+      "correct": 22,
+      "total": 24,
+      "accuracy": 0.9166666666666666
+    },
+    "B_C_color_subset": {
+      "correct": 21,
+      "total": 24,
+      "accuracy": 0.875
+    }
+  }
+}

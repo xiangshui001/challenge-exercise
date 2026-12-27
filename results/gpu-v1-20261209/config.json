@@ -1,0 +1,10 @@
+{
+  "seed": 90210,
+  "hidden": 256,
+  "batch_size": 24,
+  "lr": 0.0003,
+  "smoke_steps": 100,
+  "g1_steps": 450,
+  "g2_steps": 900,
+  "validation_every": 150
+}

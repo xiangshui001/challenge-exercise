@@ -1,0 +1,12 @@
+{
+  "name": "NVIDIA A100 80GB PCIe",
+  "torch": "2.8.0+cu126",
+  "cuda": "12.6",
+  "bf16": true,
+  "peak_allocated": 131079168,
+  "peak_reserved": 176160768,
+  "steps": 1350,
+  "seconds": 51.51080274581909,
+  "chains_available": 107,
+  "validation_only_selection": true
+}
